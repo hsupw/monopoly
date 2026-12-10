@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "name": "元宵燈會",
+  "description": "花燈映月、湯圓飄香，與換上彩色節慶新衣的猴、雞、狗、豬一起逛元宵燈會。",
+  "title": "元宵大富翁",
+  "logo": "logo.png",
+  "stylesheet": "skin.css",
+  "characters": [
+    {
+      "name": "猴",
+      "image": "characters/monkey.svg"
+    },
+    {
+      "name": "雞",
+      "image": "characters/chicken.svg"
+    },
+    {
+      "name": "狗",
+      "image": "characters/dog.svg"
+    },
+    {
+      "name": "豬",
+      "image": "characters/pig.svg"
+    }
+  ],
+  "icons": {
+    "cafe": "icons/tangyuan.svg",
+    "park": "icons/lantern.svg",
+    "shop": "icons/rabbit-lantern.svg",
+    "factory": "icons/lantern.svg",
+    "villa": "icons/pavilion.svg",
+    "house": "icons/pavilion.svg",
+    "tower": "icons/pavilion.svg"
+  },
+  "palette": {
+    "paper": "#f4eafa",
+    "grid": "#e2d3ea",
+    "ink": "#513b60",
+    "card": "#fffaf1",
+    "muted": "#7b6683",
+    "hl": "#f3d184",
+    "coral": "#eda8ad",
+    "mint": "#b4d9ce",
+    "lav": "#cfb6e4"
+  },
+  "groups": {
+    "orange": {
+      "name": "月桂街區",
+      "color": "#edc38e"
+    },
+    "pink": {
+      "name": "花燈街區",
+      "color": "#edb2c9"
+    },
+    "green": {
+      "name": "碧玉街區",
+      "color": "#add7c6"
+    },
+    "blue": {
+      "name": "映月街區",
+      "color": "#b3d0e7"
+    },
+    "purple": {
+      "name": "星燈街區",
+      "color": "#cdb5e4"
+    },
+    "air": {
+      "name": "月夜航線",
+      "color": "#d2cbe0"
+    }
+  },
+  "cells": {
+    "L4": {
+      "name": "湯圓茶館"
+    },
+    "L3": {
+      "name": "金燈銀行"
+    },
+    "T1": {
+      "name": "花燈別墅"
+    },
+    "T5": {
+      "name": "燈謎商店"
+    },
+    "T6": {
+      "name": "燈海公園"
+    },
+    "T7": {
+      "name": "月光機場"
+    },
+    "R1": {
+      "name": "碧玉學園"
+    },
+    "R3": {
+      "name": "彩燈工坊"
+    },
+    "B7": {
+      "name": "映月公寓"
+    },
+    "B6": {
+      "name": "星夜機場"
+    },
+    "B5": {
+      "name": "流光商廈"
+    },
+    "B1": {
+      "name": "月圓小築"
+    },
+    "M3": {
+      "name": "星燈高塔"
+    },
+    "M4": {
+      "name": "元宵球場"
+    }
+  },
+  "wheels": {
+    "chance": {
+      "segments": [
+        {
+          "color": "#f9e1aa"
+        },
+        {
+          "color": "#d1e9d9"
+        },
+        {
+          "color": "#efbdba"
+        },
+        {
+          "color": "#dfd1ef"
+        },
+        {
+          "color": "#f5d0cb"
+        },
+        {
+          "color": "#e2efd1"
+        },
+        {
+          "color": "#edd0b1",
+          "text": "前往月圓小築"
+        },
+        {
+          "color": "#d7e3f3"
+        }
+      ]
+    },
+    "fate": {
+      "segments": [
+        {
+          "color": "#d1e9d9"
+        },
+        {
+          "color": "#dfd1ef"
+        },
+        {
+          "color": "#e2efd1"
+        },
+        {
+          "color": "#efbdba"
+        },
+        {
+          "color": "#f9e1aa"
+        }
+      ]
+    }
+  },
+  "text": {
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 月圓小築，或拿到出獄許可。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 星燈高塔、元宵球場，直通「出事了」，較快回到起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與花燈街區）。"
+  }
+}

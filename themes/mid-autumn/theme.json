@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "name": "中秋月圓",
+  "description": "月餅飄香、玉兔相伴，與猴、雞、狗、豬一起漫遊桂花小鎮，歡度中秋團圓夜。",
+  "title": "中秋大富翁",
+  "stylesheet": "skin.css",
+  "characters": [
+    {
+      "name": "猴",
+      "image": "characters/monkey.svg"
+    },
+    {
+      "name": "雞",
+      "image": "characters/chicken.svg"
+    },
+    {
+      "name": "狗",
+      "image": "characters/dog.svg"
+    },
+    {
+      "name": "豬",
+      "image": "characters/pig.svg"
+    }
+  ],
+  "icons": {
+    "cafe": "icons/mooncake.svg",
+    "park": "icons/osmanthus.svg",
+    "shop": "icons/rabbit.svg",
+    "factory": "icons/mooncake.svg",
+    "villa": "icons/pavilion.svg",
+    "house": "icons/pavilion.svg",
+    "tower": "icons/pavilion.svg"
+  },
+  "palette": {
+    "paper": "#edf1f8",
+    "grid": "#d1dbea",
+    "ink": "#304566",
+    "card": "#fffaf0",
+    "muted": "#65728a",
+    "hl": "#f2d18a",
+    "coral": "#edb6a1",
+    "mint": "#bdd7ba",
+    "lav": "#c8bde3"
+  },
+  "groups": {
+    "orange": {
+      "name": "月餅街區",
+      "color": "#e8bc78"
+    },
+    "pink": {
+      "name": "桂香街區",
+      "color": "#edb6a1"
+    },
+    "green": {
+      "name": "玉兔街區",
+      "color": "#bdd7ba"
+    },
+    "blue": {
+      "name": "映月街區",
+      "color": "#adcde5"
+    },
+    "purple": {
+      "name": "星夜街區",
+      "color": "#c8bde3"
+    },
+    "air": {
+      "name": "月夜航線",
+      "color": "#d2cbe0"
+    }
+  },
+  "cells": {
+    "L4": {
+      "name": "月餅茶館"
+    },
+    "L3": {
+      "name": "月桂銀行"
+    },
+    "T1": {
+      "name": "桂香別墅"
+    },
+    "T5": {
+      "name": "玉兔商店"
+    },
+    "T6": {
+      "name": "賞月公園"
+    },
+    "T7": {
+      "name": "月光機場"
+    },
+    "R1": {
+      "name": "桂花學園"
+    },
+    "R3": {
+      "name": "月餅工坊"
+    },
+    "B7": {
+      "name": "映月公寓"
+    },
+    "B6": {
+      "name": "星夜機場"
+    },
+    "B5": {
+      "name": "團圓商廈"
+    },
+    "B1": {
+      "name": "月圓小築"
+    },
+    "M3": {
+      "name": "望月高塔"
+    },
+    "M4": {
+      "name": "中秋球場"
+    }
+  },
+  "wheels": {
+    "chance": {
+      "segments": [
+        {
+          "color": "#f9e1aa"
+        },
+        {
+          "color": "#d1e9d9"
+        },
+        {
+          "color": "#efbdba"
+        },
+        {
+          "color": "#dfd1ef"
+        },
+        {
+          "color": "#f5d0cb"
+        },
+        {
+          "color": "#e2efd1"
+        },
+        {
+          "color": "#edd0b1",
+          "text": "前往月圓小築"
+        },
+        {
+          "color": "#d7e3f3"
+        }
+      ]
+    },
+    "fate": {
+      "segments": [
+        {
+          "color": "#d1e9d9"
+        },
+        {
+          "color": "#dfd1ef"
+        },
+        {
+          "color": "#e2efd1"
+        },
+        {
+          "color": "#efbdba"
+        },
+        {
+          "color": "#f9e1aa"
+        }
+      ]
+    }
+  },
+  "text": {
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 月圓小築，或拿到出獄許可。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 望月高塔、中秋球場，直通「出事了」，較快回到起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與桂香街區）。"
+  },
+  "logo": "logo.png"
+}

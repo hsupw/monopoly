@@ -1,0 +1,135 @@
+/* 經典小鎮美術；尺寸與排列由共用樣式管理。 */
+body{background-image:radial-gradient(ellipse at 15% 0%,#fffaf0,transparent 60%),radial-gradient(#b8b09d55 .8px,transparent .8px);background-size:100% 100%,18px 18px}
+.board{box-shadow:0 5px 0 #a5ada6,0 14px 30px #293d4826}
+.cell{background-image:linear-gradient(145deg,#ffffff66,transparent 65%)}
+.cell .ico{filter:drop-shadow(0 2px 0 #293d4812)}
+.band{background-image:linear-gradient(180deg,#ffffff40,transparent);border-bottom-color:#293d4870}
+.nm{letter-spacing:.015em}
+.t-chance{background-color:#fae9af}.t-chance .mark{color:#916515;text-shadow:0 2px 0 #fff9df}
+.t-fate{background-color:#f6d5c9}.t-fate .mark{color:#a34e3b;text-shadow:0 2px 0 #fff0e8}
+.t-go{background-color:#cde8d7}
+.go-word{color:#2f6b54;border-color:#2f6b54;background:#fffdf2;box-shadow:0 2px 0 #2f6b5420}
+.t-jail{background:repeating-linear-gradient(135deg,#e5e8e6 0 7px,#d8dedb 7px 9px)}
+.t-rest,.t-fork{background-color:#e9ece3}.t-rest .ico{color:#638271}
+.t-path{background-color:#f8edca}
+.t-portal{background-color:#e6dcf1}.t-tax{background-color:#f3d1c9}.t-bonus{background-color:#d5eadc}
+.t-airport{background-color:#edf3f5}
+.interior{background-color:#f7f3e9;background-image:radial-gradient(#b6b7a84a .8px,transparent .8px);background-size:12px 12px}
+.interior::after{color:#7b8473;opacity:.08}
+.wheel-mini svg{filter:drop-shadow(0 3px 0 #293d4860) drop-shadow(0 6px 5px #293d481a)}
+.deck{color:#46574e}
+.cjail{background:repeating-linear-gradient(135deg,#e4e8e3 0 7px,#d4dcd6 7px 9px);box-shadow:0 3px 0 #293d483d}
+.cj-text{background:#fffdf7}
+.card,.mcard{box-shadow:0 4px 0 #293d4833,0 12px 32px #293d481a}
+.setup-card{background-image:linear-gradient(180deg,#f9edcf 0,#fffdf7 135px)}
+.setup-logo span{background:#f5d477;box-shadow:3px 4px 0 #293d4826}
+.setup-sub{color:#53656b}
+.seg{background:#fffdf7;border-color:#87938e}
+.seg button+button{border-left-color:#87938e}
+.seg button.on{background:#354f4b}
+.btn{background:#fffdf7;box-shadow:2px 3px 0 #293d4870}
+.btn:hover{box-shadow:3px 4px 0 #293d4870}
+.btn.primary{background:var(--cur)}
+.round,.pchip{background:#fffdf7}
+.pchip{box-shadow:0 2px 0 #293d4855}
+.pchip.active{box-shadow:0 2px 0 var(--c),0 0 0 2px #fffdf7}
+@media(prefers-reduced-motion:reduce){.token.active .token-in,.pchip.active .tok{animation:none}}
+
+/* 與角色標題一致的徽章、奶油白骰子及圓潤操作卡。 */
+.tok,.token-in{background-image:linear-gradient(145deg,#ffffff55,transparent 60%);box-shadow:0 0 0 2px var(--ink),0 3px 0 #243e4d35}
+.tok .theme-image,.token-in .theme-image{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 1px 0 #243e4d22)}
+.own-dot .theme-image{width:1em;height:1em}
+#turn{background:linear-gradient(145deg,#fff8e4,#fffdf7 65%);border-color:#354f58;box-shadow:0 4px 0 #b5a680,0 10px 24px #243e4d26}
+#turn .tok.lg{border-color:#fff4d1}
+.turn-name{color:#243e4d}
+.turn-status{color:#586b72}
+.die{background:linear-gradient(145deg,#fffef5 20%,#fff0ce 85%);border-color:#354f58;box-shadow:inset 2px 2px 0 #ffffff,inset -2px -3px 0 #e2c89d,0 3px 0 #ac9471,0 5px 7px #243e4d1c}
+.die i.on{background:radial-gradient(circle at 35% 30%,#47616c,#243e4d 75%);box-shadow:0 1px 0 #fff}
+#turn .actions .btn{border-radius:14px;box-shadow:inset 0 2px 0 #ffffff66,0 3px 0 #243e4d88;transition:transform .12s,box-shadow .12s}
+#turn .actions .btn.primary{background:linear-gradient(180deg,#ffe58d,#f1bf54);color:#243e4d;text-shadow:0 1px 0 #fff3cd}
+#turn .actions .btn:hover{transform:translateY(-1px);box-shadow:inset 0 2px 0 #ffffff66,0 4px 0 #243e4d88}
+#turn .actions .btn:active{transform:translateY(2px);box-shadow:inset 0 1px 0 #ffffff66,0 1px 0 #243e4d88}
+.pcard-ico{width:56px;height:56px}
+
+/* 金色機會、珊瑚命運：沿用原扇區角度與文字，裝飾只在外框。 */
+.wheel-art path{stroke:#354b59;stroke-width:1.5}
+.wheel-art text{fill:#243e4d}
+.wheel-art .wheel-rim{stroke:#735b37}
+.wheel-fate .wheel-rim{stroke:#825047}
+.wheel-fate .wheel-rim-light{stroke:#efa88c}
+.wheel-fate .wheel-hub{fill:#f7c4b0}
+.wheel-chance .wheel-hub{fill:#ffe4a0}
+.wheel-mini svg,.wheel-rot svg{filter:drop-shadow(0 3px 0 #8b7955) drop-shadow(0 6px 6px #243e4d25)}
+.wheel-card{background:linear-gradient(155deg,#fff0c5,#fffdf7 60%);border-color:#66583c;box-shadow:0 4px 0 #b3a078,0 12px 30px #243e4d33}
+#wheelModal[data-kind="fate"] .wheel-card{background:linear-gradient(155deg,#fae0d5,#fffdf7 60%);border-color:#855f54}
+.pointer{width:26px;height:34px;border:0;top:-12px;border-radius:12px 12px 8px 8px;background:#374d57;clip-path:polygon(0 0,100% 0,100% 42%,50% 100%,0 42%);filter:drop-shadow(0 2px 0 #243e4d55)}
+.pointer::after{content:"";position:absolute;inset:3px 4px 7px;background:#f6cb6c;clip-path:polygon(0 0,100% 0,100% 36%,50% 100%,0 36%);border-radius:7px}
+#wheelModal[data-kind="fate"] .pointer::after{background:#efa18e}
+#wBtns .btn{background:linear-gradient(#ffe594,#efbf62);color:#243e4d;text-shadow:none;box-shadow:inset 0 2px 0 #fff5cf,0 3px 0 #8c784e}
+.w-result{background:#ffffff80;border-radius:12px;padding:8px}
+.dmark{box-shadow:inset 0 2px 0 #ffffff99,0 2px 0 #243e4d25}
+.t-chance .mark,.t-fate .mark{width:1.05em;height:1.05em;display:grid;place-items:center;border:2px solid #745c31;border-radius:50%;font-size:calc(var(--u)*.4);background:linear-gradient(#fff1bf,#f5cd71);box-shadow:0 2px 0 #b69554}
+.t-fate .mark{border-color:#925848;background:linear-gradient(#ffe5d9,#efac95);box-shadow:0 2px 0 #ba816d}
+.t-portal{background-image:radial-gradient(ellipse at center,#faf0ff,#dfd2ed)}
+.t-jail,.cjail{background:repeating-linear-gradient(135deg,#e8eeeb 0 10px,#dce5e2 10px 12px)}
+.t-rest{background-image:linear-gradient(#f3f4dc,#deead8)}
+.t-tax{background-image:linear-gradient(#ffe9d2,#f4d0c0)}
+.t-bonus{background-image:radial-gradient(ellipse at center,#fff4c6,#dcebd2)}
+@media(max-height:500px) and (min-width:500px){
+  .wheel-stage{width:min(190px,45vh);margin:6px auto}
+  .wheel-card{padding:10px 16px}
+  .wheel-card h2{font-size:17px;margin-bottom:4px}
+  .wheel-card .w-result{padding:4px;font-size:13px}
+  .wheel-card .w-result b{font-size:17px}
+  .wheel-card #wBtns{margin-top:6px;min-height:36px}
+  .wheel-card #wBtns .btn{padding:7px 12px}
+}
+
+/* 地契、角色名牌、設定與頒獎畫面。 */
+.pcard{background:#fffcf2;border-color:#52615b;box-shadow:0 3px 0 #d9cba9}
+.pcard-band{background-image:linear-gradient(145deg,#ffffff88,transparent);border-bottom:2px solid #52615b;padding:12px}
+.pcard-band::before{content:"土地契約";display:block;letter-spacing:.2em;font-size:11px;color:#42534e;margin-bottom:6px}
+.pcard-band b{font-size:24px;overflow-wrap:anywhere}
+.pcard-ico{background:#fff9e6;border:2px solid #ffffffc0;border-radius:16px;width:64px;height:64px;padding:5px;margin-bottom:6px}
+.pcard td{padding:7px 10px;border-bottom-color:#d8cfb9}
+.pcard tr.th{background:#f1ead7}.pcard tr.hl{background:#ffedb0}
+.pcard-group{background:#f7f0df}.mate{border-color:#a1977e;border-radius:8px}
+.after{background:#f5edd7;padding:9px 12px;border-radius:10px}
+.mcard .m-btns{position:sticky;bottom:-18px;background:var(--card);padding:10px 0 4px;z-index:2;border-top:1px solid #ddd4be}
+.mcard .m-btns .btn{white-space:normal;min-height:42px;overflow-wrap:anywhere}
+#modal .m-btns .primary,#info .m-btns .primary,#btnStart{background:linear-gradient(#ffe79a,#f0be59);color:#243e4d;text-shadow:0 1px 0 #fff3d0;box-shadow:inset 0 2px 0 #fff5ce,0 3px 0 #9d8553}
+.pchip{background:linear-gradient(#fffef7,#f6eed9);border-color:#53645f;box-shadow:0 3px 0 #b6b49e}
+.pchip.active{border-color:var(--c);background:color-mix(in srgb,var(--c) 15%,#fff8df);box-shadow:0 3px 0 var(--c),inset 0 0 0 1px #fff}
+.pchip.active::after{content:"";position:absolute;left:50%;top:-7px;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:5px solid var(--c)}
+.pc-cash{color:#354e4b}.pl{background:#f9f4e6;border-color:#e6ddc6}.pl.active{border-color:var(--c)}
+.pl-name{overflow-wrap:anywhere}.pl-cash{color:#3a6253}.pl-assets{color:#67756d}
+.setup-card{background:linear-gradient(#f9e9bf,#fffdf7 180px)}
+.setup-card .sp{padding:6px;background:#f6f0df;border-radius:14px;border:1px solid #e0d6bf}
+.setup-card .sp input{background:#fffdf6;border-color:#a7afa0;box-shadow:inset 0 2px 0 #293d4809}
+.setup-card .seg{border-color:#85988b;box-shadow:0 2px 0 #d5d7c3}
+.setup-card .seg button.on{background:linear-gradient(#d1e6c8,#a9c9ad);color:#263f38;box-shadow:inset 0 2px 0 #eef6df}
+.setup-card .seg button:focus-visible{outline-offset:-3px}
+.top .btn,.round{background:linear-gradient(#fffdf4,#f4ecd7);border-color:#52645e;box-shadow:0 2px 0 #aeb4a3}
+.top .btn[aria-pressed="true"]{background:#f6d986}
+.victory-hero{text-align:center;background:radial-gradient(ellipse at center,#ffebaa,#fffaf0 75%);border:1px solid #e4cf98;border-radius:18px;padding:12px;margin-bottom:12px}
+.victory-avatar{width:78px;height:78px;margin:0 auto;position:relative}
+.victory-avatar .tok{width:70px;height:70px;margin:4px auto}
+.victory-cup{position:absolute;right:-10px;bottom:-4px;width:36px;height:40px;filter:drop-shadow(0 2px 0 #ba995a)}
+.victory-name{font-size:21px;font-weight:900;overflow-wrap:anywhere;margin-top:8px}.victory-total{color:#79602a;font-weight:700}
+.rank{border:1px solid #e3dbc8;border-radius:12px;padding:9px 8px;margin:7px 0;background:#faf6eb;gap:8px}
+.rank.win{background:linear-gradient(110deg,#ffe9a5,#fff9e7);border-color:#d0aa59}
+.rank b{min-width:0;overflow-wrap:anywhere}.rk-v{flex:none;font-size:14px}.medal{flex:none;font-size:16px;font-weight:900;color:#80672f}
+@media(max-width:360px){.pcard td{padding:6px;font-size:12px}.pcard-band b{font-size:21px}.rank{gap:5px}.rank .tok{width:28px;height:28px}.rank .rk-v{font-size:12px}.setup-card .sp{gap:6px;padding:5px}.setup-card .seg button{padding:7px 8px}.mcard .m-btns{bottom:-18px}}
+.setup-row .seg{max-width:100%;min-width:0;flex-wrap:wrap}
+.setup-row .seg button{flex:1 1 auto}
+.setup-card .m-btns{bottom:-18px}
+@media(max-width:360px){.setup-row .seg button{padding:7px 8px;font-size:12px}.setup-card{padding-inline:16px}}
+
+/* 實體紙板邊緣與淡色小鎮底紋；不增加格子尺寸或互動覆蓋層。 */
+body{background-color:#f3eddf;background-image:radial-gradient(ellipse at 50% 12%,#fffdf4 0,transparent 72%),radial-gradient(#b4a98b30 .7px,transparent .9px);background-size:100% 100%,16px 16px}
+.board{border-color:#425952;box-shadow:0 0 0 2px #f9e9bc,0 0 0 4px #8b987f,0 6px 0 4px #b6aa88,0 9px 0 4px #7d8975,0 16px 24px #344b4326}
+.interior{background-color:#f8f3e5;background-image:url('town-pattern.svg'),radial-gradient(ellipse at 50% 30%,#fffaf0,transparent 80%);background-size:calc(var(--u)*3) calc(var(--u)*2),100% 100%;background-position:center bottom,center;background-repeat:repeat,no-repeat;box-shadow:inset 0 0 16px #c7b78422}
+.in-right{background-color:#f7f0e5}
+.interior::after{opacity:.035;pointer-events:none}
+@media(max-width:420px),(max-height:500px){.board{box-shadow:0 0 0 1px #f9e9bc,0 0 0 2px #8b987f,0 4px 0 2px #b6aa88,0 6px 0 2px #7d8975,0 10px 16px #344b4320}}
+@media(forced-colors:active){.board{box-shadow:none}.interior{background-image:none}}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "name": "新春團圓",
+  "description": "紅燈籠點亮新春小鎮，與穿上年節新衣的猴、雞、狗、豬一起迎春納福。",
+  "title": "新春大富翁",
+  "logo": "logo.png",
+  "stylesheet": "skin.css",
+  "characters": [
+    {
+      "name": "猴",
+      "image": "characters/monkey.svg"
+    },
+    {
+      "name": "雞",
+      "image": "characters/chicken.svg"
+    },
+    {
+      "name": "狗",
+      "image": "characters/dog.svg"
+    },
+    {
+      "name": "豬",
+      "image": "characters/pig.svg"
+    }
+  ],
+  "icons": {
+    "park": "icons/lantern.svg",
+    "shop": "icons/envelope.svg",
+    "bank": "icons/ingot.svg",
+    "cafe": "icons/tea.svg",
+    "villa": "icons/courtyard.svg",
+    "house": "icons/courtyard.svg"
+  },
+  "palette": {
+    "paper": "#fbefe1",
+    "grid": "#edd8c2",
+    "ink": "#583630",
+    "card": "#fffaf0",
+    "muted": "#85685a",
+    "hl": "#f2cd78",
+    "coral": "#eaa398",
+    "mint": "#acd1b6",
+    "lav": "#cbb9da"
+  },
+  "groups": {
+    "orange": {
+      "name": "金桔街區",
+      "color": "#edc18a"
+    },
+    "pink": {
+      "name": "桃花街區",
+      "color": "#ecb0b3"
+    },
+    "green": {
+      "name": "如意街區",
+      "color": "#abd0b0"
+    },
+    "blue": {
+      "name": "瑞雲街區",
+      "color": "#b1cddd"
+    },
+    "purple": {
+      "name": "錦繡街區",
+      "color": "#cab6dc"
+    },
+    "air": {
+      "name": "迎春航線",
+      "color": "#d4c9ad"
+    }
+  },
+  "cells": {
+    "L4": {
+      "name": "迎春茶館"
+    },
+    "L3": {
+      "name": "元寶銀行"
+    },
+    "T1": {
+      "name": "團圓別墅"
+    },
+    "T5": {
+      "name": "年貨商店"
+    },
+    "T6": {
+      "name": "燈籠公園"
+    },
+    "T7": {
+      "name": "迎春機場"
+    },
+    "R1": {
+      "name": "如意學園"
+    },
+    "R3": {
+      "name": "錦繡工坊"
+    },
+    "B7": {
+      "name": "瑞雲公寓"
+    },
+    "B6": {
+      "name": "納福機場"
+    },
+    "B5": {
+      "name": "金玉商廈"
+    },
+    "B1": {
+      "name": "福滿小築"
+    },
+    "M3": {
+      "name": "吉祥高塔"
+    },
+    "M4": {
+      "name": "新春球場"
+    }
+  },
+  "wheels": {
+    "chance": {
+      "segments": [
+        {
+          "color": "#fae2a8"
+        },
+        {
+          "color": "#d6e9c6"
+        },
+        {
+          "color": "#efb6a8"
+        },
+        {
+          "color": "#ddd3e6"
+        },
+        {
+          "color": "#f4cec1"
+        },
+        {
+          "color": "#e5edc9"
+        },
+        {
+          "color": "#f1d0a1",
+          "text": "前往福滿小築"
+        },
+        {
+          "color": "#d6e3ed"
+        }
+      ]
+    },
+    "fate": {
+      "segments": [
+        {
+          "color": "#d6e9c6"
+        },
+        {
+          "color": "#ddd3e6"
+        },
+        {
+          "color": "#e5edc9"
+        },
+        {
+          "color": "#efb6a8"
+        },
+        {
+          "color": "#fae2a8"
+        }
+      ]
+    }
+  },
+  "text": {
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 福滿小築，或拿到出獄許可。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 吉祥高塔、新春球場，直通「出事了」，較快回到起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與桃花街區）。"
+  }
+}

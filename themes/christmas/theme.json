@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "name": "聖誕嘉年華",
+  "description": "雪花與燈飾點亮聖誕小鎮，與換上節慶裝扮的猴、雞、狗、豬一起歡度聖誕。",
+  "title": "聖誕大富翁",
+  "logo": "logo.png",
+  "stylesheet": "skin.css",
+  "characters": [
+    {"name": "猴", "image": "characters/monkey.svg"},
+    {"name": "雞", "image": "characters/chicken.svg"},
+    {"name": "狗", "image": "characters/dog.svg"},
+    {"name": "豬", "image": "characters/pig.svg"}
+  ],
+  "icons": {"park": "icons/tree.svg", "shop": "icons/gift.svg", "cafe": "icons/cocoa.svg", "villa": "icons/cottage.svg", "house": "icons/cottage.svg", "factory": "icons/gift.svg"},
+  "palette": {"paper": "#edf4f0", "grid": "#d6e4de", "ink": "#29483f", "card": "#fffdf5", "muted": "#5e756c", "hl": "#f3d28a", "coral": "#e8a29c", "mint": "#a7cfb7", "lav": "#c3c8e3"},
+  "groups": {
+    "orange": {"name": "薑餅街區", "color": "#eac18d"},
+    "pink": {"name": "冬青街區", "color": "#e7aaa9"},
+    "green": {"name": "聖誕街區", "color": "#a5ceb5"},
+    "blue": {"name": "雪花街區", "color": "#afd3e5"},
+    "purple": {"name": "星願街區", "color": "#c7bce1"},
+    "air": {"name": "雪夜航線", "color": "#c3d8d5"}
+  },
+  "cells": {
+    "L4": {"name": "可可咖啡"}, "L3": {"name": "金鈴銀行"},
+    "T1": {"name": "薑餅別墅"}, "T5": {"name": "禮物商店"}, "T6": {"name": "聖誕公園"}, "T7": {"name": "北極機場"},
+    "R1": {"name": "冬青學園"}, "R3": {"name": "禮物工坊"},
+    "B7": {"name": "雪花公寓"}, "B6": {"name": "雪夜機場"}, "B5": {"name": "銀雪商廈"}, "B1": {"name": "雪松小築"},
+    "M3": {"name": "星願高塔"}, "M4": {"name": "鈴鐺球場"}
+  },
+  "wheels": {
+    "chance": {"segments": [
+      {"color": "#f7e3ad"}, {"color": "#c7e3ce"}, {"color": "#efbbb4"}, {"color": "#d5e2ed"},
+      {"color": "#f5d3c8"}, {"color": "#deecd2"}, {"text": "前往雪松小築", "color": "#ecd2ac"}, {"color": "#dae7ef"}
+    ]},
+    "fate": {"segments": [
+      {"color": "#c7e3ce"}, {"color": "#d5e2ed"}, {"color": "#deecd2"}, {"color": "#efbbb4"}, {"color": "#f7e3ad"}
+    ]}
+  },
+  "text": {
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 雪松小築，或拿到出獄許可。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 星願高塔、鈴鐺球場，直通「出事了」，較快回到起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與冬青街區）。"
+  }
+}

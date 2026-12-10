@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>猴雞狗豬大富翁｜免費網頁桌遊・2～4 人與 AI 對戰</title>
+<meta name="description" content="猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="猴雞狗豬大富翁">
+<meta property="og:title" content="猴雞狗豬大富翁｜免費網頁桌遊・2～4 人與 AI 對戰">
+<meta property="og:description" content="猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。">
+<meta property="og:image" content="themes/default/logo.png">
+<meta property="og:image:width" content="2172">
+<meta property="og:image:height" content="724">
+<meta property="og:image:alt" content="猴雞狗豬大富翁遊戲標誌">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="猴雞狗豬大富翁｜免費網頁桌遊・2～4 人與 AI 對戰">
+<meta name="twitter:description" content="猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。">
+<meta name="twitter:image" content="themes/default/logo.png">
+<meta name="twitter:image:alt" content="猴雞狗豬大富翁遊戲標誌">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "猴雞狗豬大富翁",
+      "inLanguage": "zh-Hant-TW",
+      "description": "猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。"
+    },
+    {
+      "@type": "VideoGame",
+      "@id": "#game",
+      "name": "猴雞狗豬大富翁",
+      "description": "猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。",
+      "image": "themes/default/logo.png",
+      "inLanguage": "zh-Hant-TW",
+      "genre": [
+        "桌遊",
+        "策略遊戲"
+      ],
+      "gamePlatform": "Web browser",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "支援現代網頁瀏覽器的裝置",
+      "numberOfPlayers": {
+        "@type": "QuantitativeValue",
+        "minValue": 2,
+        "maxValue": 4
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TWD"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ec4b3c">
+<meta name="apple-mobile-web-app-title" content="猴雞狗豬大富翁">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/fonts-local.css">
+<link rel="stylesheet" href="css/style.css?v=20261015-drag">
+<link rel="stylesheet" href="themes/default/skin.css?v=20260922-board">
+</head>
+<body>
+<header class="top">
+  <div class="logo"><img class="logo-image" src="themes/default/logo.png" width="2172" height="724" alt="大富翁" fetchpriority="high"><span data-theme-title hidden>大富翁</span></div>
+  <div class="top-r">
+    <span class="round" id="roundBadge">第 1 回合</span>
+    <button class="btn sm icon" id="btnSound" title="音效開關"></button>
+    <button class="btn sm icon" id="btnSpeed" title="快速模式"></button>
+    <button class="btn sm" id="btnRules">規則</button>
+    <button class="btn sm" id="btnRestart" aria-label="重新開始"><span class="wide-only">重新開始</span><span class="narrow-only">重來</span></button>
+  </div>
+</header>
+<main class="layout">
+  <div class="board-wrap" id="boardWrap"><div class="board" id="board"></div>
+  <div class="dice-float" id="diceFloat"><section class="card" id="turn" aria-label="目前回合">
+    <div class="turn-drag-hint" aria-hidden="true">⠿ 拖曳移動</div>
+    <div class="turn-head">
+      <div class="tok lg" id="curTok"></div>
+      <div class="turn-who"><div class="turn-name" id="curName"></div><div class="turn-status" id="curStatus" aria-live="polite"></div></div>
+      <div class="dice"><div class="die" id="die1" role="img"></div><div class="die" id="die2" role="img"></div></div>
+    </div>
+    <div class="actions" id="actions"></div>
+  </section></div>
+  </div>
+  <div class="pchips" id="pchips" role="group" aria-label="玩家"></div>
+  <section class="card players popover" id="players" aria-labelledby="playersTitle">
+    <div class="pop-head"><h3 id="playersTitle">玩家</h3><button class="btn sm icon" id="playersClose" aria-label="關閉玩家資訊" title="關閉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div id="playerList"></div>
+  </section>
+</main>
+
+<div class="overlay" id="modal"><div class="mcard" role="dialog" aria-modal="true" aria-labelledby="mTitle"><h2 class="m-title" id="mTitle"></h2><div class="m-body"></div><div class="m-btns"></div></div></div>
+<div class="overlay" id="wheelModal"><div class="mcard wheel-card" role="dialog" aria-modal="true" aria-labelledby="wTitle" tabindex="-1"><h2 id="wTitle"></h2><div class="wheel-stage"><div class="pointer"></div><div class="wheel-rot" id="wRot"></div></div><div class="w-result" id="wResult" aria-live="polite"></div><div class="m-btns" id="wBtns"></div></div></div>
+<div class="overlay" id="info"><div class="mcard" role="dialog" aria-modal="true" aria-labelledby="iTitle"><h2 id="iTitle"></h2><div class="m-body" id="iBody"></div><div class="m-btns"><button class="btn primary" id="iClose">關閉</button></div></div></div>
+<div class="overlay" id="setup">
+  <div class="mcard setup-card" role="dialog" aria-modal="true" aria-label="開局設定">
+    <div class="setup-logo"><img class="logo-image" src="themes/default/logo.png" width="2172" height="724" alt="大富翁"><span data-theme-title hidden>大富翁</span></div>
+    <h1 class="setup-game-title">猴雞狗豬大富翁</h1>
+    <p class="setup-sub">免費網頁桌遊・同一台裝置輪流玩</p>
+    <p class="setup-intro">與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租！支援 2～4 位玩家、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。</p>
+    <div class="setup-row theme-row">
+      <label for="themeSelect">遊戲主題</label>
+      <select id="themeSelect" disabled aria-describedby="themeDescription"><option value="default">經典原版</option></select>
+    </div>
+    <p id="themeDescription" class="theme-description"></p>
+    <p id="themeStatus" class="theme-status" role="status" aria-live="polite"></p>
+    <div class="setup-row">玩家人數
+      <div class="seg" data-name="count" role="group" aria-label="玩家人數"><button data-v="2">2 人</button><button data-v="3" class="on">3 人</button><button data-v="4">4 人</button></div>
+    </div>
+    <div id="setupPlayers"></div>
+    <div class="setup-row">起始資金
+      <div class="seg" data-name="cash" role="group" aria-label="起始資金"><button data-v="15000">$15,000</button><button data-v="20000" class="on">$20,000</button><button data-v="30000">$30,000</button></div>
+    </div>
+    <div class="setup-row">回合上限
+      <div class="seg" data-name="rounds" role="group" aria-label="回合上限"><button data-v="0">無限</button><button data-v="15">15</button><button data-v="20" class="on">20</button><button data-v="30">30</button></div>
+    </div>
+    <button class="btn resume" id="btnResume" hidden></button>
+    <div class="m-btns"><button class="btn" id="setupRules">遊戲規則</button><button class="btn primary" id="btnStart" disabled>開始遊戲</button></div>
+  </div>
+</div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<p id="saveStatus" role="status" aria-live="polite" hidden></p>
+<p id="bootStatus" role="status">正在載入遊戲…</p>
+
+<script src="js/theme.js?v=20261015-fixes"></script>
+<script src="js/bootstrap.js?v=20261015-drag-bounds"></script>
+</body>
+</html>

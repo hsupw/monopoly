@@ -1,0 +1,37 @@
+{
+  "name": "猴雞狗豬大富翁",
+  "short_name": "猴雞狗豬大富翁",
+  "description": "猴雞狗豬大富翁是免費網頁桌遊，與猴、雞、狗、豬一起擲骰子、買地、蓋房與收租。支援 2～4 位玩家同一台裝置輪流玩、AI 電腦對手、多種節慶主題與瀏覽器存檔，免安裝即可遊玩。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#ec4b3c",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

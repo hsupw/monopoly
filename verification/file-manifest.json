@@ -1,0 +1,1425 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 26,
+      "sha256": "88e6ec8976a799b7cc4fff5050fc7e9081b7e082c199e907b268262a6568be59"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "bytes": 100,
+      "sha256": "bbe47da683573e1acae56ba178005bea9c9ead889b06b41775510129ad8371ca"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 659,
+      "sha256": "20aa74b1cf6011390fe6c8eaca0231ad867a69b2d607583b2634bf46741bc777"
+    },
+    {
+      "path": "archive/cloud-history.bundle",
+      "bytes": 10190875,
+      "sha256": "30b0cf66ae47056c3232519b7b57e8fa571df622534ec056547448584b0e8d3d"
+    },
+    {
+      "path": "archive/cloud-v10-original-source.tar.gz",
+      "bytes": 10153256,
+      "sha256": "950794f18423895d3ff006715829324a617666f067333be013f4f2a24c07cd8e"
+    },
+    {
+      "path": "archive/site-versions.json",
+      "bytes": 10845,
+      "sha256": "2183a963c822e650a59e3a9d368f5d13d5e5ad6aa3877a24bc0da2235c8c042d"
+    },
+    {
+      "path": "archive/source-verification.json",
+      "bytes": 181,
+      "sha256": "bb620f08246c5bdcb5328ad0b44427db93854d4392319e0b93cc4a047ce6f54e"
+    },
+    {
+      "path": "conversations/6acb8748-1bb0-83ee-8ac8-028e3bf291c5.json",
+      "bytes": 11074,
+      "sha256": "2d1acd1e89b81c62ef79e5e8760951768d23cc91e9f86109ed36f1c77e975f05"
+    },
+    {
+      "path": "conversations/6acb92eb-b458-83e8-a5c2-49094d2e59b3.json",
+      "bytes": 3031,
+      "sha256": "c055501c668efca2734493b3abad5cd0f434363db5e07d57606d8aa2393532b0"
+    },
+    {
+      "path": "conversations/6acb95bd-a1c0-83ec-88de-eea52d96e6f2.json",
+      "bytes": 2425,
+      "sha256": "cd206ccd4f81b1acb579ff43631b8ba1390dc6309594ac2873db9ea6e7388282"
+    },
+    {
+      "path": "conversations/6acf9f37-9e14-83e8-9a74-1b507581a5df.json",
+      "bytes": 2240,
+      "sha256": "f9d94d7fff368c629e42048565105e6b620e6c40a4ce5e6eaa21f7ca355cc5cd"
+    },
+    {
+      "path": "conversations/6acfa742-74a4-83ec-a4ef-ed5e01b8e2fb.json",
+      "bytes": 8526,
+      "sha256": "92aef2a32be1c82bc0edc94ee463c4d3fdde69219c6959897130f2193528a752"
+    },
+    {
+      "path": "conversations/6aee158a-de28-83e8-a8d2-f02600cf0656.json",
+      "bytes": 3781,
+      "sha256": "90dc96926e7711d37f1eee7f48230509c5bf141d40109d141086bd7e09bf5817"
+    },
+    {
+      "path": "conversations/attachments/6acfa742-74a4-83ec-a4ef-ed5e01b8e2fb/image.png",
+      "bytes": 65121,
+      "sha256": "014c6d6b69f4e4cec436409a36efa945a97759b1aca5275a569cb5f3c7cfd741"
+    },
+    {
+      "path": "conversations/README.md",
+      "bytes": 1135,
+      "sha256": "e3c7cc505730459ef0f8bb0f1be76262306d411ab1c7fdd0377d6e2583241b42"
+    },
+    {
+      "path": "conversations/下載專案檔案.md",
+      "bytes": 1522,
+      "sha256": "b857d5cefa8e512a79fb25566ff5f6b52b3ad3173ef21ed35c89a48a357ede3d"
+    },
+    {
+      "path": "conversations/新增SEO提升網站搜尋排名.md",
+      "bytes": 742,
+      "sha256": "441101cec42b5a1c3dbc9e46b288d104f41d979c66715cc7860463c100a25672"
+    },
+    {
+      "path": "conversations/新增中秋主題.md",
+      "bytes": 946,
+      "sha256": "8e405806b7a1de3fbdb1709c76f0451a59b2e98d10e5591df6a368f8133c29b4"
+    },
+    {
+      "path": "conversations/本次搬遷對話.md",
+      "bytes": 1662,
+      "sha256": "b1753342837b74709147463996d6b306db010ff9614afe107487bd7bb8fc6056"
+    },
+    {
+      "path": "conversations/檢查遊戲程式碼.md",
+      "bytes": 412,
+      "sha256": "d70f7ea7f1b9a0c3e14c98292e58d9c4ce521681238b3d7b15b66c93d6b0853a"
+    },
+    {
+      "path": "conversations/檢查遊戲程式碼漏洞.md",
+      "bytes": 4201,
+      "sha256": "a92008f8e6c8ba6f85b4568bf60fa81b1fdf1689b5a0783f7c8f7a0aca669e0b"
+    },
+    {
+      "path": "conversations/部署大富翁網站.md",
+      "bytes": 6255,
+      "sha256": "3dd72b6d58234b9d478da16926037fcb1da246f0ef4c9feb653a00f58ebad9c1"
+    },
+    {
+      "path": "css/fonts-local.css",
+      "bytes": 888,
+      "sha256": "aaa989f4ae6f9d8f80b00799150aa3dad1399c52653a89899f1ddccac3d973f9"
+    },
+    {
+      "path": "css/style.css",
+      "bytes": 26816,
+      "sha256": "4b820ff48536581fc482a9d9f30a972f8fe58b8d3a6e1680aaa04d4b4ace25e9"
+    },
+    {
+      "path": "dist/css/fonts-local.css",
+      "bytes": 888,
+      "sha256": "aaa989f4ae6f9d8f80b00799150aa3dad1399c52653a89899f1ddccac3d973f9"
+    },
+    {
+      "path": "dist/css/style.css",
+      "bytes": 26816,
+      "sha256": "4b820ff48536581fc482a9d9f30a972f8fe58b8d3a6e1680aaa04d4b4ace25e9"
+    },
+    {
+      "path": "dist/fonts/fredoka-500.ttf",
+      "bytes": 48792,
+      "sha256": "69dd373c3a195748b359f4dedd3152bae62807e6815e993fbf5df7938b696b40"
+    },
+    {
+      "path": "dist/fonts/fredoka-700.ttf",
+      "bytes": 48588,
+      "sha256": "a7d1d662d6afe2bc7f9ba11dc6247eb06d9587c2210fee04d9edb83d555670c2"
+    },
+    {
+      "path": "dist/fonts/Fredoka-OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "path": "dist/fonts/noto-sans-tc-400.ttf",
+      "bytes": 7090820,
+      "sha256": "619662a0583f38311e92666927e5edbfd30f2a1fbe8593685660bd11bdd46a10"
+    },
+    {
+      "path": "dist/fonts/noto-sans-tc-700.ttf",
+      "bytes": 7085600,
+      "sha256": "33e8464f3432fd9eba5fa6ff74f5fb9ee612cad703877bd71c36e6f167c0a7e3"
+    },
+    {
+      "path": "dist/fonts/noto-sans-tc-900.ttf",
+      "bytes": 7079852,
+      "sha256": "be5212f485e78febd893acdd720573a086f9f2d53c8ecdf1b7664322d1e93e6e"
+    },
+    {
+      "path": "dist/fonts/NotoSansTC-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "dist/fonts/sources.json",
+      "bytes": 859,
+      "sha256": "528209881e12314ea2511af2fa9ec4dbef12e9c515b6f32fc600d49ab02ed43f"
+    },
+    {
+      "path": "dist/icons/apple-touch-icon.png",
+      "bytes": 12953,
+      "sha256": "e50165661cbad7e2f73c90915b0b67db9c78486fd305e0719acc307f3d04e997"
+    },
+    {
+      "path": "dist/icons/favicon-32.png",
+      "bytes": 2120,
+      "sha256": "0d1db358b1771a512e925a2673dfd0e9b8cb552db6239722ed9a0f443ddb9d42"
+    },
+    {
+      "path": "dist/icons/icon-192.png",
+      "bytes": 16987,
+      "sha256": "1b3510c5dd01ddee59b3bdf5adb59b60940da8d2c793997abac30a46839da36c"
+    },
+    {
+      "path": "dist/icons/icon-512.png",
+      "bytes": 49234,
+      "sha256": "aa9a6675e2b30c9d9a2573f455758d44d4f07b6654adce0fc1a57f4322f1f796"
+    },
+    {
+      "path": "dist/icons/icon-maskable-512.png",
+      "bytes": 37178,
+      "sha256": "0d0c9f7be8582389d658eb15914a82ae75d4f0eb96072aace9e8e4e2b304705a"
+    },
+    {
+      "path": "dist/icons/icon.svg",
+      "bytes": 1636,
+      "sha256": "1969969132b2daf85aeecd772c41223c1ae74c178962e8ca07373386258d597b"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 9575,
+      "sha256": "e5749c4b232863e77a6003f24eeb7ea88409eb448752d938f4c6d01797b18d81"
+    },
+    {
+      "path": "dist/js/ai.js",
+      "bytes": 3645,
+      "sha256": "e51b2cf6d39c9dcd506c3e09f80123a51392d337fcf913af4c81ce215edf3510"
+    },
+    {
+      "path": "dist/js/app.js",
+      "bytes": 73278,
+      "sha256": "12d6064914a9097b014d3f377e2ebda22b134b9a2c438802742709caa666f202"
+    },
+    {
+      "path": "dist/js/bootstrap.js",
+      "bytes": 1239,
+      "sha256": "78b4d2cdb853376f884e2a197a91fc99b9c910cfab5bfce9277905feb2fecd84"
+    },
+    {
+      "path": "dist/js/engine.js",
+      "bytes": 22589,
+      "sha256": "bb3c3ed36e0931d9903f07e345f8f649f16a3863ddd89b53c54f79cd5bfd2695"
+    },
+    {
+      "path": "dist/js/theme.js",
+      "bytes": 11534,
+      "sha256": "7e871a10c0277921f4cb3e4df8b9ce1819f9d4cd31e2d2e26725c31f5ea8eaf4"
+    },
+    {
+      "path": "dist/manifest.webmanifest",
+      "bytes": 1014,
+      "sha256": "61c32d2d15e1610416178f1ea611dab71833d3639db5f9c0b0aa6c1e5eabf8c7"
+    },
+    {
+      "path": "dist/robots.txt",
+      "bytes": 81,
+      "sha256": "359a239a94f8ef941850391bfbe387aeabb951cf0f8b199fbdebba6483a412b4"
+    },
+    {
+      "path": "dist/sitemap.xml",
+      "bytes": 200,
+      "sha256": "46be1c35a528c041a251cfc859f7bac378a9b2dec7983557bb00aad23266edfa"
+    },
+    {
+      "path": "dist/themes/catalog.json",
+      "bytes": 1184,
+      "sha256": "7696856133a6c00bce6372c4df4ffaeb8ab55256ad258cd739cfaa98d26b2c0d"
+    },
+    {
+      "path": "dist/themes/christmas/characters/chicken.svg",
+      "bytes": 1214,
+      "sha256": "512784b06ce8f7bc0a8b90c51cf27c44f58c3a0d7e286e2b54936362214e1deb"
+    },
+    {
+      "path": "dist/themes/christmas/characters/dog.svg",
+      "bytes": 1314,
+      "sha256": "05daab28dca306a9a1081f57048f18991389f35d5efc135bebcf6255fcac05f8"
+    },
+    {
+      "path": "dist/themes/christmas/characters/monkey.svg",
+      "bytes": 1507,
+      "sha256": "740b5d50304bd65fbc4597e6972fc726738fc153442a7905d6cfe7ac3ca67573"
+    },
+    {
+      "path": "dist/themes/christmas/characters/pig.svg",
+      "bytes": 1301,
+      "sha256": "f4d469a0f0eccc1850c6b8f0b9806ce538637999b3e72a724faccdb55bcbeaa0"
+    },
+    {
+      "path": "dist/themes/christmas/icons/cocoa.svg",
+      "bytes": 469,
+      "sha256": "d3bf1cbf952b303d5c8a631b3433bd236ca284bcaddfb11793232a73ba85c182"
+    },
+    {
+      "path": "dist/themes/christmas/icons/cottage.svg",
+      "bytes": 383,
+      "sha256": "5e3178350c067c9417dc6ca0ec5b500c7e906fe30904b6c5bf93330e3f65c7f8"
+    },
+    {
+      "path": "dist/themes/christmas/icons/gift.svg",
+      "bytes": 352,
+      "sha256": "bdb75e7e3b961b469c9714d5dae0ef2f5e5abf0c8085d7778cfb5f7cac1f3284"
+    },
+    {
+      "path": "dist/themes/christmas/icons/tree.svg",
+      "bytes": 503,
+      "sha256": "cc57cf5d63e977974fe1e749331d38a52257eb2ce4216ad4d5ab99dcd1b5594a"
+    },
+    {
+      "path": "dist/themes/christmas/logo.png",
+      "bytes": 1638883,
+      "sha256": "d267fb88e465034b7c70a0495260bae6398ef1e0d898d00573fdc3ef12669424"
+    },
+    {
+      "path": "dist/themes/christmas/skin.css",
+      "bytes": 3101,
+      "sha256": "8c8a5b7bafe948f3f2fc2deddf73f99e634e38a1050f386083b9a06624776822"
+    },
+    {
+      "path": "dist/themes/christmas/snow-pattern.svg",
+      "bytes": 404,
+      "sha256": "bc1d1b7b0b4262e9382e7afb99d208975e2d9ce1c6d15dbb0d7a3317ec6322c4"
+    },
+    {
+      "path": "dist/themes/christmas/theme.json",
+      "bytes": 2626,
+      "sha256": "df2fe30da89318df26dc4a1d540f8b1ebb204647c000e03d87f18ee604861369"
+    },
+    {
+      "path": "dist/themes/default/characters/chicken.svg",
+      "bytes": 953,
+      "sha256": "308c176a47f62fbd09334d9557e2998908846ca24dda789e5cc2668490aee9f0"
+    },
+    {
+      "path": "dist/themes/default/characters/dog.svg",
+      "bytes": 1119,
+      "sha256": "30f24d2b48a0355ed9801d1feec5c6e34c70026cb5da7b11bc0b22af7f2696dd"
+    },
+    {
+      "path": "dist/themes/default/characters/monkey.svg",
+      "bytes": 1252,
+      "sha256": "8451e2db2789108fb90264993f814569df2a72d8465c24cf8283c85e8d0a4a1d"
+    },
+    {
+      "path": "dist/themes/default/characters/pig.svg",
+      "bytes": 1067,
+      "sha256": "beca111122293f529f94c32f4a65d5329ffdc76c5e3742e4ef8724e82f8e92e9"
+    },
+    {
+      "path": "dist/themes/default/icons/apartment.svg",
+      "bytes": 1070,
+      "sha256": "bf1909d79a9a4d8d65987152074413d5d3322d0f137f694c4768dcbb1ce86bf5"
+    },
+    {
+      "path": "dist/themes/default/icons/ban.svg",
+      "bytes": 456,
+      "sha256": "6452b2ec2ae4c36c1f2c0cf2246bd196e5e830aa25690003e27034d3e62b12d4"
+    },
+    {
+      "path": "dist/themes/default/icons/bank.svg",
+      "bytes": 720,
+      "sha256": "fdcc160684e2d632dae71845f9cc0202c92f7bc9794d0a3ef4a9337d9837c313"
+    },
+    {
+      "path": "dist/themes/default/icons/building.svg",
+      "bytes": 1072,
+      "sha256": "4ef9e4afd18f1a11d3858e2dc8b684caf92e655e82f29ac7ac507f13550fb489"
+    },
+    {
+      "path": "dist/themes/default/icons/cafe.svg",
+      "bytes": 800,
+      "sha256": "d33f94df863b37a2eeea326a6de477f432d8de8ce70db2e55545bbe8e1a6796c"
+    },
+    {
+      "path": "dist/themes/default/icons/coin.svg",
+      "bytes": 521,
+      "sha256": "a33cde95b6de7304ec9afbc1a596241acd64efbb9cb15f1ba5c7b4cc800d8b4d"
+    },
+    {
+      "path": "dist/themes/default/icons/down.svg",
+      "bytes": 286,
+      "sha256": "f61bd2d73af3a69d9476f83cca0b519dfd9fabc1a06274301c7e12694936405d"
+    },
+    {
+      "path": "dist/themes/default/icons/factory.svg",
+      "bytes": 813,
+      "sha256": "d73fc1349b0e5478b376910ee9283327437b9d4b724d2a0ea064635eb7ff80a9"
+    },
+    {
+      "path": "dist/themes/default/icons/fork.svg",
+      "bytes": 333,
+      "sha256": "0cb544ff2b3369a18c0a3e774e3653665332152a898dc60e7cda9f2bcf08ee8a"
+    },
+    {
+      "path": "dist/themes/default/icons/house.svg",
+      "bytes": 748,
+      "sha256": "b02a0e7cb36fac565b116752feb320ec9805bed3d1e6679876f12a43f6d2fb6f"
+    },
+    {
+      "path": "dist/themes/default/icons/jail.svg",
+      "bytes": 528,
+      "sha256": "0e156d589f4250c3b51582a640c793be4bfc51dbbeafc9c178684bf10242a277"
+    },
+    {
+      "path": "dist/themes/default/icons/park.svg",
+      "bytes": 766,
+      "sha256": "0eb6178ae9c80fdce1c7d6fc7dd3f76db9bce2568b06a8842c4ea187e66485be"
+    },
+    {
+      "path": "dist/themes/default/icons/plane.svg",
+      "bytes": 588,
+      "sha256": "3bf0484b353ac25944567c40b24992d53b5de06568eee3a1fb4af0c16304b8e6"
+    },
+    {
+      "path": "dist/themes/default/icons/school.svg",
+      "bytes": 942,
+      "sha256": "19a24910a8809511d84a802b2b3d711b4aeba475c65263c69b9fdae43609eaa1"
+    },
+    {
+      "path": "dist/themes/default/icons/shop.svg",
+      "bytes": 718,
+      "sha256": "15b7da0d6abaf5d7e36ccce7806f5e2d366ed300a89404a73926d18ce6761359"
+    },
+    {
+      "path": "dist/themes/default/icons/stadium.svg",
+      "bytes": 757,
+      "sha256": "84d9e2a9ec9c264015effe96294611ccdd7dbaa9edf87b23d3ca2a3657cea834"
+    },
+    {
+      "path": "dist/themes/default/icons/tower.svg",
+      "bytes": 1081,
+      "sha256": "e24d9e5cba503ced27ae50c650b39256a38f29e0b2405fdc430a16335277d427"
+    },
+    {
+      "path": "dist/themes/default/icons/tv.svg",
+      "bytes": 577,
+      "sha256": "690c6b078b883afb6ad315a0c1ed54ad7582115ffd4c6d4e224fdc1c8ffb353d"
+    },
+    {
+      "path": "dist/themes/default/icons/up.svg",
+      "bytes": 286,
+      "sha256": "7f64976431848ea3a76707ac6f0a6128e78fd9922f4958ee12a563f58601df90"
+    },
+    {
+      "path": "dist/themes/default/icons/villa.svg",
+      "bytes": 808,
+      "sha256": "5aef198ca510dff8dca58ab96f3e8b2976da4a91c195ec4fb6bf7ff37d0df821"
+    },
+    {
+      "path": "dist/themes/default/icons/warn.svg",
+      "bytes": 326,
+      "sha256": "1d1f9a7848cdc31f56a50f01ca186187fc74375e4a6090cda90ad3916d0f27de"
+    },
+    {
+      "path": "dist/themes/default/logo.png",
+      "bytes": 1239711,
+      "sha256": "f3524470459a489ed819589eef3d67991e8313baa2e3b6d3e22946860b299074"
+    },
+    {
+      "path": "dist/themes/default/skin.css",
+      "bytes": 11139,
+      "sha256": "f7bd4057d625d67fe53a38ee1b9fd81fc6bc0927461e01537ff700773b7b0cb0"
+    },
+    {
+      "path": "dist/themes/default/theme.json",
+      "bytes": 11369,
+      "sha256": "548f8c3bc826859071cd8b86059279da4a6d68451df32c31cb773649844571fa"
+    },
+    {
+      "path": "dist/themes/default/town-pattern.svg",
+      "bytes": 614,
+      "sha256": "64a972d29ed7660d8df7d727b1dc6344c0e852200740ef43b5a5d0db952ddaeb"
+    },
+    {
+      "path": "dist/themes/halloween/characters/bat.svg",
+      "bytes": 455,
+      "sha256": "dbec3ec42440bc799129cd58fb53b558a5248e13a0491b85bb113877206f0385"
+    },
+    {
+      "path": "dist/themes/halloween/characters/cat.svg",
+      "bytes": 508,
+      "sha256": "b64f54a3ba14dc2c5c033517bc2adc523dfae791d4bafe88d445df2fa0f42f9d"
+    },
+    {
+      "path": "dist/themes/halloween/characters/chicken.svg",
+      "bytes": 1259,
+      "sha256": "c36a98d38b810abdd583611e920001cd51c930271e77dc52f3219187be642d58"
+    },
+    {
+      "path": "dist/themes/halloween/characters/dog.svg",
+      "bytes": 1453,
+      "sha256": "8bd177afc9a669b8488e0f86261bfa2be27432483f63c716fffc78a466a626cc"
+    },
+    {
+      "path": "dist/themes/halloween/characters/ghost.svg",
+      "bytes": 425,
+      "sha256": "8e1f0b0f659cfb2cee18208ac00fa55170ff005289422aede405d4ce90bb05f6"
+    },
+    {
+      "path": "dist/themes/halloween/characters/monkey.svg",
+      "bytes": 1727,
+      "sha256": "994dce9ef8ef939d0364af12263dde396a76439a6ee17d7bf6f3cd5273b90f38"
+    },
+    {
+      "path": "dist/themes/halloween/characters/pig.svg",
+      "bytes": 1560,
+      "sha256": "b0f4b2fbc451ab8f2ff469a74eeba931ef3f6c45c330854654ed7d918a13217c"
+    },
+    {
+      "path": "dist/themes/halloween/characters/pumpkin.svg",
+      "bytes": 434,
+      "sha256": "e3469e11bb523c8562f58766c4ad0acb286604ea95519149cac276be577c020d"
+    },
+    {
+      "path": "dist/themes/halloween/icons/candy.svg",
+      "bytes": 361,
+      "sha256": "f912a79b4e3dc01c0d63d72aa3edaa69ccc8f1177bee402de5474bec0abad78a"
+    },
+    {
+      "path": "dist/themes/halloween/icons/cauldron.svg",
+      "bytes": 447,
+      "sha256": "d44d97d786b1e418134cfedb64a8cd7e4e5b8c69183904f3f2053f6f2510e62e"
+    },
+    {
+      "path": "dist/themes/halloween/icons/haunted-house.svg",
+      "bytes": 386,
+      "sha256": "815d93f4dab81ab8ce1011643df1af6165d766300d6f5f1f74aae5395bd7975a"
+    },
+    {
+      "path": "dist/themes/halloween/icons/pumpkin.svg",
+      "bytes": 434,
+      "sha256": "e3469e11bb523c8562f58766c4ad0acb286604ea95519149cac276be577c020d"
+    },
+    {
+      "path": "dist/themes/halloween/logo.png",
+      "bytes": 1657691,
+      "sha256": "f8d6301b305509869831e1ccfbbd38a94ad88a4d1f0311cb8c50a476024fbb5d"
+    },
+    {
+      "path": "dist/themes/halloween/night-pattern.svg",
+      "bytes": 447,
+      "sha256": "660db6b736c1b06a6a2fc0c9cdaaf68d02c070a8af2d187d81f763cf8a31b50a"
+    },
+    {
+      "path": "dist/themes/halloween/skin.css",
+      "bytes": 2966,
+      "sha256": "17bf1dea27e84043a8fc69baadefab8de622f6e746451b7ebd25b5d8173f198f"
+    },
+    {
+      "path": "dist/themes/halloween/theme.json",
+      "bytes": 2482,
+      "sha256": "e7af9061bc1363c53cb319fe3d534c149c5039c2b6a2abec183f6d101fb34c9b"
+    },
+    {
+      "path": "dist/themes/lantern-festival/characters/chicken.svg",
+      "bytes": 1199,
+      "sha256": "83f9ca74fa46693e4fb3555bcd17a9d989ff36b4ab7c9471ed52f12fee37b426"
+    },
+    {
+      "path": "dist/themes/lantern-festival/characters/dog.svg",
+      "bytes": 1365,
+      "sha256": "c4fdaea87e8ea7ed0b91b234520d5b923f5cdb392a567b51934abadc632b5aab"
+    },
+    {
+      "path": "dist/themes/lantern-festival/characters/monkey.svg",
+      "bytes": 1498,
+      "sha256": "0d96fbbd56e0ae91382ce56cf498f431b513ccca456ab253d18208a4daaf597c"
+    },
+    {
+      "path": "dist/themes/lantern-festival/characters/pig.svg",
+      "bytes": 1313,
+      "sha256": "1d13f0b6fabd5759053bbe9b6d20617de56bfb197bdb3a843e17896d98e258ad"
+    },
+    {
+      "path": "dist/themes/lantern-festival/icons/lantern.svg",
+      "bytes": 471,
+      "sha256": "11cf2fb4cb2232d3e73a035c0e62277ad4a31622865d03807cab7c53971db2cd"
+    },
+    {
+      "path": "dist/themes/lantern-festival/icons/pavilion.svg",
+      "bytes": 421,
+      "sha256": "4a4ed06ee42c3acc657a0df4332dc88e8ed07f04c843e4e73be90ccf9c8a3ad0"
+    },
+    {
+      "path": "dist/themes/lantern-festival/icons/rabbit-lantern.svg",
+      "bytes": 556,
+      "sha256": "7315a1be474fb52fbed25754905a9f7e5442d80237e0c1254cf6f55667af346c"
+    },
+    {
+      "path": "dist/themes/lantern-festival/icons/tangyuan.svg",
+      "bytes": 518,
+      "sha256": "ed6b4225518ab60b80d84d3928c84dade2e99587d24bd2ff2e508d63edd8d816"
+    },
+    {
+      "path": "dist/themes/lantern-festival/lantern-pattern.svg",
+      "bytes": 508,
+      "sha256": "22b2ba5f18d0039e34d2189ef35795d91011800cd25b0fa506a6fdd2fbe6f54a"
+    },
+    {
+      "path": "dist/themes/lantern-festival/logo.png",
+      "bytes": 1820457,
+      "sha256": "976911defdb17dc9d29f41f599dba7335f0e162242768eb6e4541248258256b1"
+    },
+    {
+      "path": "dist/themes/lantern-festival/skin.css",
+      "bytes": 2971,
+      "sha256": "8d5e6e2ad89818bf84bb9211577da6dc47371f4a6eff0a04fd631d485859d0c5"
+    },
+    {
+      "path": "dist/themes/lantern-festival/theme.json",
+      "bytes": 3518,
+      "sha256": "5588b1ea6717c80a95837957aa0b6abfb3bcdcf6ab1226841ad685910c44f00e"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/characters/chicken.svg",
+      "bytes": 1187,
+      "sha256": "0957505efb40cb01ea128e908567b0754d9dca6791033beb2dd601bb66755982"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/characters/dog.svg",
+      "bytes": 1353,
+      "sha256": "368ceb472b787591102e318a33576cc29e331c3769531abb387c8b0818bfa58d"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/characters/monkey.svg",
+      "bytes": 1802,
+      "sha256": "48982490ef7f0e7cd58e0af0a033c6dbb68f35271ccd6be1aeca058481f25ca6"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/characters/pig.svg",
+      "bytes": 1617,
+      "sha256": "1b0309dfeb2bbd3d7ffb408748d9476dcf8517a5e830b04f5a3430267e30c844"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/icons/courtyard.svg",
+      "bytes": 404,
+      "sha256": "a3eec0c52f1219bbf6838f78e9f326893f9b72117708a43733cfdcea6abc53ba"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/icons/envelope.svg",
+      "bytes": 375,
+      "sha256": "c6b3884cb594e0d44293e90be4008e67cc8ffb71859cddb7bf795cd697ff412b"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/icons/ingot.svg",
+      "bytes": 342,
+      "sha256": "506cc4673b245346cbfda8b49d22ae0a9228d9c98323ea0d01327354124d6546"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/icons/lantern.svg",
+      "bytes": 382,
+      "sha256": "443c047dfb6ce61801d2a020a34efcbe4632a93a172fd582863dc8232b55b47f"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/icons/tea.svg",
+      "bytes": 344,
+      "sha256": "dd5836d7f143eabe1abd7d0941c9b87ea0ae982ffa6b49a40cde252a4134099d"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/logo.png",
+      "bytes": 1643522,
+      "sha256": "f4fc06a825fdb3aff93fa67da5b95edd2ef95419cfa3d59ffa70d96d4d7691ad"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/skin.css",
+      "bytes": 3094,
+      "sha256": "39278383918d693f2b4e58229d67a4380d1f8d80f2d948f45b547a0d286c8338"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/spring-pattern.svg",
+      "bytes": 487,
+      "sha256": "949b2d18423fe7fae5ffbdb85cf36c215e023a82843c218d8b2779a79ff4fa02"
+    },
+    {
+      "path": "dist/themes/lunar-new-year/theme.json",
+      "bytes": 3460,
+      "sha256": "e7efc5e360022757e562c60ef33ec90e0da0d3122ae58f3ece25161b5041bb00"
+    },
+    {
+      "path": "dist/themes/mid-autumn/characters/chicken.svg",
+      "bytes": 1221,
+      "sha256": "e00756a39a56909b3eae2a7483d4a06c087cef5f2fde5e3fdf0e27f748837d12"
+    },
+    {
+      "path": "dist/themes/mid-autumn/characters/dog.svg",
+      "bytes": 1387,
+      "sha256": "0eafc522defcdae0e7714af749b77e62cd4bd8a0298602d7f5a05201ee812371"
+    },
+    {
+      "path": "dist/themes/mid-autumn/characters/monkey.svg",
+      "bytes": 1520,
+      "sha256": "330ae303044e6e98df759f411d05c1b5c60c15348192a9c27c71a6913c9b0d49"
+    },
+    {
+      "path": "dist/themes/mid-autumn/characters/pig.svg",
+      "bytes": 1335,
+      "sha256": "86afd21570a25a15a41804f24c7c46cda31f3e769b5eb4376df4bf7f56506cda"
+    },
+    {
+      "path": "dist/themes/mid-autumn/icons/moon.svg",
+      "bytes": 468,
+      "sha256": "8dcee4bb16e4dbaef36633416250a2331db6eea5b0da0be81042fe4a7012bf1f"
+    },
+    {
+      "path": "dist/themes/mid-autumn/icons/mooncake.svg",
+      "bytes": 457,
+      "sha256": "3046200fbfeed5b2c5ab192ee3acdd95297c20220d27fd25da8923c57c0c9d18"
+    },
+    {
+      "path": "dist/themes/mid-autumn/icons/osmanthus.svg",
+      "bytes": 447,
+      "sha256": "fdef1f7120af604322c13d422f5709ef65ecbeecf92f9b0048c179ed1d4f0dff"
+    },
+    {
+      "path": "dist/themes/mid-autumn/icons/pavilion.svg",
+      "bytes": 411,
+      "sha256": "733d81814c55af7b50c5883895962d360c569316cd5e34faeaf4472fa9eed7ea"
+    },
+    {
+      "path": "dist/themes/mid-autumn/icons/rabbit.svg",
+      "bytes": 760,
+      "sha256": "7a5518b4e7961070875da01e0e2f6c845d6548f127d3e593943c7086f19f6313"
+    },
+    {
+      "path": "dist/themes/mid-autumn/logo.png",
+      "bytes": 2071250,
+      "sha256": "a823c80950bb9e38c42eec9c2634f845c4f3810c80b75253758fbc594f931450"
+    },
+    {
+      "path": "dist/themes/mid-autumn/moon-pattern.svg",
+      "bytes": 361,
+      "sha256": "eef657559922513282ef30df9b0c0ffdcfff2fe52e893a92f3e61e608d2303db"
+    },
+    {
+      "path": "dist/themes/mid-autumn/skin.css",
+      "bytes": 2968,
+      "sha256": "3d738526b956250328024de40f703a478690ae7d6db5221004867e318353ed42"
+    },
+    {
+      "path": "dist/themes/mid-autumn/theme.json",
+      "bytes": 3513,
+      "sha256": "ffc8fd824c2ed33ae08518eb67208b99f6ac33708ebf4fd2d8abba4d39961ce9"
+    },
+    {
+      "path": "dist/themes/README.md",
+      "bytes": 5474,
+      "sha256": "fb3b19268ecbeb29ce787bdbc72ef29daa1c1205a5cbabd8bdda951382055993"
+    },
+    {
+      "path": "fonts/fredoka-500.ttf",
+      "bytes": 48792,
+      "sha256": "69dd373c3a195748b359f4dedd3152bae62807e6815e993fbf5df7938b696b40"
+    },
+    {
+      "path": "fonts/fredoka-700.ttf",
+      "bytes": 48588,
+      "sha256": "a7d1d662d6afe2bc7f9ba11dc6247eb06d9587c2210fee04d9edb83d555670c2"
+    },
+    {
+      "path": "fonts/Fredoka-OFL.txt",
+      "bytes": 4388,
+      "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab"
+    },
+    {
+      "path": "fonts/noto-sans-tc-400.ttf",
+      "bytes": 7090820,
+      "sha256": "619662a0583f38311e92666927e5edbfd30f2a1fbe8593685660bd11bdd46a10"
+    },
+    {
+      "path": "fonts/noto-sans-tc-700.ttf",
+      "bytes": 7085600,
+      "sha256": "33e8464f3432fd9eba5fa6ff74f5fb9ee612cad703877bd71c36e6f167c0a7e3"
+    },
+    {
+      "path": "fonts/noto-sans-tc-900.ttf",
+      "bytes": 7079852,
+      "sha256": "be5212f485e78febd893acdd720573a086f9f2d53c8ecdf1b7664322d1e93e6e"
+    },
+    {
+      "path": "fonts/NotoSansTC-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "fonts/sources.json",
+      "bytes": 859,
+      "sha256": "528209881e12314ea2511af2fa9ec4dbef12e9c515b6f32fc600d49ab02ed43f"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "bytes": 12953,
+      "sha256": "e50165661cbad7e2f73c90915b0b67db9c78486fd305e0719acc307f3d04e997"
+    },
+    {
+      "path": "icons/favicon-32.png",
+      "bytes": 2120,
+      "sha256": "0d1db358b1771a512e925a2673dfd0e9b8cb552db6239722ed9a0f443ddb9d42"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 16987,
+      "sha256": "1b3510c5dd01ddee59b3bdf5adb59b60940da8d2c793997abac30a46839da36c"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 49234,
+      "sha256": "aa9a6675e2b30c9d9a2573f455758d44d4f07b6654adce0fc1a57f4322f1f796"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "bytes": 37178,
+      "sha256": "0d0c9f7be8582389d658eb15914a82ae75d4f0eb96072aace9e8e4e2b304705a"
+    },
+    {
+      "path": "icons/icon.svg",
+      "bytes": 1636,
+      "sha256": "1969969132b2daf85aeecd772c41223c1ae74c178962e8ca07373386258d597b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9575,
+      "sha256": "e5749c4b232863e77a6003f24eeb7ea88409eb448752d938f4c6d01797b18d81"
+    },
+    {
+      "path": "js/ai.js",
+      "bytes": 3645,
+      "sha256": "e51b2cf6d39c9dcd506c3e09f80123a51392d337fcf913af4c81ce215edf3510"
+    },
+    {
+      "path": "js/app.js",
+      "bytes": 73278,
+      "sha256": "12d6064914a9097b014d3f377e2ebda22b134b9a2c438802742709caa666f202"
+    },
+    {
+      "path": "js/bootstrap.js",
+      "bytes": 1239,
+      "sha256": "78b4d2cdb853376f884e2a197a91fc99b9c910cfab5bfce9277905feb2fecd84"
+    },
+    {
+      "path": "js/engine.js",
+      "bytes": 22589,
+      "sha256": "bb3c3ed36e0931d9903f07e345f8f649f16a3863ddd89b53c54f79cd5bfd2695"
+    },
+    {
+      "path": "js/theme.js",
+      "bytes": 11534,
+      "sha256": "7e871a10c0277921f4cb3e4df8b9ce1819f9d4cd31e2d2e26725c31f5ea8eaf4"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 1014,
+      "sha256": "61c32d2d15e1610416178f1ea611dab71833d3639db5f9c0b0aa6c1e5eabf8c7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2060,
+      "sha256": "9923a21dbdc10ea0a0f247b5136112036a6becbaf84d54eed931602eba826c8f"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 81,
+      "sha256": "359a239a94f8ef941850391bfbe387aeabb951cf0f8b199fbdebba6483a412b4"
+    },
+    {
+      "path": "scripts/prepare-static.cjs",
+      "bytes": 499,
+      "sha256": "41e6c438e412238f24da82e4375347b1aba2d994ce0a5473a008db1002f6f283"
+    },
+    {
+      "path": "scripts/serve-local.cjs",
+      "bytes": 1820,
+      "sha256": "c6391ab341172cd74fdbf5eae93910782dd38f8a6ec427fbcda3c419f844e930"
+    },
+    {
+      "path": "scripts/verify-files.cjs",
+      "bytes": 1537,
+      "sha256": "24055d17432e0c4752a42203437da7f53ba384e841b0cd51dd89b7eba595817d"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 200,
+      "sha256": "46be1c35a528c041a251cfc859f7bac378a9b2dec7983557bb00aad23266edfa"
+    },
+    {
+      "path": "tests/app.test.cjs",
+      "bytes": 16613,
+      "sha256": "9d901f671bb76d8651190a1e119f145da7ef6c93697e20bb2c8a234392b1ad3f"
+    },
+    {
+      "path": "tests/balance.test.js",
+      "bytes": 4150,
+      "sha256": "4970585b276e88f986925046f52d49ddaea053aac35264b2bbe706f7d2ad4006"
+    },
+    {
+      "path": "tests/default-theme-baseline.json",
+      "bytes": 114,
+      "sha256": "4a55e3622c29e42ef63541e914f1d27b7e513097e0d402bbe98c03dcdb3d70ff"
+    },
+    {
+      "path": "tests/engine.test.js",
+      "bytes": 20984,
+      "sha256": "41c8cdd63359ac4e8d72aa6868177b5c4cef26e2b36ae37fcba2c111f15a5ce5"
+    },
+    {
+      "path": "tests/harness.js",
+      "bytes": 2430,
+      "sha256": "65611718f0bd1c27660d7bf4430d3a6908f2fe7c481a1eeff8e1a50205937cea"
+    },
+    {
+      "path": "tests/index.html",
+      "bytes": 847,
+      "sha256": "5773aaf21dca4e18e60757e692af24de3be48890e4acb99bc74c9347ccd96940"
+    },
+    {
+      "path": "tests/run.cjs",
+      "bytes": 11801,
+      "sha256": "87fd8f68ee69c4f88703b47f400d7d145976bb7c9d18b8741cb5c2f8dc057354"
+    },
+    {
+      "path": "tests/sim.js",
+      "bytes": 5116,
+      "sha256": "d8d07682cdf92da889022f7d89b0ffe635f41025c3b8344516822fc1935aa7d1"
+    },
+    {
+      "path": "themes/catalog.json",
+      "bytes": 1184,
+      "sha256": "7696856133a6c00bce6372c4df4ffaeb8ab55256ad258cd739cfaa98d26b2c0d"
+    },
+    {
+      "path": "themes/christmas/characters/chicken.svg",
+      "bytes": 1214,
+      "sha256": "512784b06ce8f7bc0a8b90c51cf27c44f58c3a0d7e286e2b54936362214e1deb"
+    },
+    {
+      "path": "themes/christmas/characters/dog.svg",
+      "bytes": 1314,
+      "sha256": "05daab28dca306a9a1081f57048f18991389f35d5efc135bebcf6255fcac05f8"
+    },
+    {
+      "path": "themes/christmas/characters/monkey.svg",
+      "bytes": 1507,
+      "sha256": "740b5d50304bd65fbc4597e6972fc726738fc153442a7905d6cfe7ac3ca67573"
+    },
+    {
+      "path": "themes/christmas/characters/pig.svg",
+      "bytes": 1301,
+      "sha256": "f4d469a0f0eccc1850c6b8f0b9806ce538637999b3e72a724faccdb55bcbeaa0"
+    },
+    {
+      "path": "themes/christmas/icons/cocoa.svg",
+      "bytes": 469,
+      "sha256": "d3bf1cbf952b303d5c8a631b3433bd236ca284bcaddfb11793232a73ba85c182"
+    },
+    {
+      "path": "themes/christmas/icons/cottage.svg",
+      "bytes": 383,
+      "sha256": "5e3178350c067c9417dc6ca0ec5b500c7e906fe30904b6c5bf93330e3f65c7f8"
+    },
+    {
+      "path": "themes/christmas/icons/gift.svg",
+      "bytes": 352,
+      "sha256": "bdb75e7e3b961b469c9714d5dae0ef2f5e5abf0c8085d7778cfb5f7cac1f3284"
+    },
+    {
+      "path": "themes/christmas/icons/tree.svg",
+      "bytes": 503,
+      "sha256": "cc57cf5d63e977974fe1e749331d38a52257eb2ce4216ad4d5ab99dcd1b5594a"
+    },
+    {
+      "path": "themes/christmas/logo.png",
+      "bytes": 1638883,
+      "sha256": "d267fb88e465034b7c70a0495260bae6398ef1e0d898d00573fdc3ef12669424"
+    },
+    {
+      "path": "themes/christmas/skin.css",
+      "bytes": 3101,
+      "sha256": "8c8a5b7bafe948f3f2fc2deddf73f99e634e38a1050f386083b9a06624776822"
+    },
+    {
+      "path": "themes/christmas/snow-pattern.svg",
+      "bytes": 404,
+      "sha256": "bc1d1b7b0b4262e9382e7afb99d208975e2d9ce1c6d15dbb0d7a3317ec6322c4"
+    },
+    {
+      "path": "themes/christmas/theme.json",
+      "bytes": 2626,
+      "sha256": "df2fe30da89318df26dc4a1d540f8b1ebb204647c000e03d87f18ee604861369"
+    },
+    {
+      "path": "themes/default/characters/chicken.svg",
+      "bytes": 953,
+      "sha256": "308c176a47f62fbd09334d9557e2998908846ca24dda789e5cc2668490aee9f0"
+    },
+    {
+      "path": "themes/default/characters/dog.svg",
+      "bytes": 1119,
+      "sha256": "30f24d2b48a0355ed9801d1feec5c6e34c70026cb5da7b11bc0b22af7f2696dd"
+    },
+    {
+      "path": "themes/default/characters/monkey.svg",
+      "bytes": 1252,
+      "sha256": "8451e2db2789108fb90264993f814569df2a72d8465c24cf8283c85e8d0a4a1d"
+    },
+    {
+      "path": "themes/default/characters/pig.svg",
+      "bytes": 1067,
+      "sha256": "beca111122293f529f94c32f4a65d5329ffdc76c5e3742e4ef8724e82f8e92e9"
+    },
+    {
+      "path": "themes/default/icons/apartment.svg",
+      "bytes": 1070,
+      "sha256": "bf1909d79a9a4d8d65987152074413d5d3322d0f137f694c4768dcbb1ce86bf5"
+    },
+    {
+      "path": "themes/default/icons/ban.svg",
+      "bytes": 456,
+      "sha256": "6452b2ec2ae4c36c1f2c0cf2246bd196e5e830aa25690003e27034d3e62b12d4"
+    },
+    {
+      "path": "themes/default/icons/bank.svg",
+      "bytes": 720,
+      "sha256": "fdcc160684e2d632dae71845f9cc0202c92f7bc9794d0a3ef4a9337d9837c313"
+    },
+    {
+      "path": "themes/default/icons/building.svg",
+      "bytes": 1072,
+      "sha256": "4ef9e4afd18f1a11d3858e2dc8b684caf92e655e82f29ac7ac507f13550fb489"
+    },
+    {
+      "path": "themes/default/icons/cafe.svg",
+      "bytes": 800,
+      "sha256": "d33f94df863b37a2eeea326a6de477f432d8de8ce70db2e55545bbe8e1a6796c"
+    },
+    {
+      "path": "themes/default/icons/coin.svg",
+      "bytes": 521,
+      "sha256": "a33cde95b6de7304ec9afbc1a596241acd64efbb9cb15f1ba5c7b4cc800d8b4d"
+    },
+    {
+      "path": "themes/default/icons/down.svg",
+      "bytes": 286,
+      "sha256": "f61bd2d73af3a69d9476f83cca0b519dfd9fabc1a06274301c7e12694936405d"
+    },
+    {
+      "path": "themes/default/icons/factory.svg",
+      "bytes": 813,
+      "sha256": "d73fc1349b0e5478b376910ee9283327437b9d4b724d2a0ea064635eb7ff80a9"
+    },
+    {
+      "path": "themes/default/icons/fork.svg",
+      "bytes": 333,
+      "sha256": "0cb544ff2b3369a18c0a3e774e3653665332152a898dc60e7cda9f2bcf08ee8a"
+    },
+    {
+      "path": "themes/default/icons/house.svg",
+      "bytes": 748,
+      "sha256": "b02a0e7cb36fac565b116752feb320ec9805bed3d1e6679876f12a43f6d2fb6f"
+    },
+    {
+      "path": "themes/default/icons/jail.svg",
+      "bytes": 528,
+      "sha256": "0e156d589f4250c3b51582a640c793be4bfc51dbbeafc9c178684bf10242a277"
+    },
+    {
+      "path": "themes/default/icons/park.svg",
+      "bytes": 766,
+      "sha256": "0eb6178ae9c80fdce1c7d6fc7dd3f76db9bce2568b06a8842c4ea187e66485be"
+    },
+    {
+      "path": "themes/default/icons/plane.svg",
+      "bytes": 588,
+      "sha256": "3bf0484b353ac25944567c40b24992d53b5de06568eee3a1fb4af0c16304b8e6"
+    },
+    {
+      "path": "themes/default/icons/school.svg",
+      "bytes": 942,
+      "sha256": "19a24910a8809511d84a802b2b3d711b4aeba475c65263c69b9fdae43609eaa1"
+    },
+    {
+      "path": "themes/default/icons/shop.svg",
+      "bytes": 718,
+      "sha256": "15b7da0d6abaf5d7e36ccce7806f5e2d366ed300a89404a73926d18ce6761359"
+    },
+    {
+      "path": "themes/default/icons/stadium.svg",
+      "bytes": 757,
+      "sha256": "84d9e2a9ec9c264015effe96294611ccdd7dbaa9edf87b23d3ca2a3657cea834"
+    },
+    {
+      "path": "themes/default/icons/tower.svg",
+      "bytes": 1081,
+      "sha256": "e24d9e5cba503ced27ae50c650b39256a38f29e0b2405fdc430a16335277d427"
+    },
+    {
+      "path": "themes/default/icons/tv.svg",
+      "bytes": 577,
+      "sha256": "690c6b078b883afb6ad315a0c1ed54ad7582115ffd4c6d4e224fdc1c8ffb353d"
+    },
+    {
+      "path": "themes/default/icons/up.svg",
+      "bytes": 286,
+      "sha256": "7f64976431848ea3a76707ac6f0a6128e78fd9922f4958ee12a563f58601df90"
+    },
+    {
+      "path": "themes/default/icons/villa.svg",
+      "bytes": 808,
+      "sha256": "5aef198ca510dff8dca58ab96f3e8b2976da4a91c195ec4fb6bf7ff37d0df821"
+    },
+    {
+      "path": "themes/default/icons/warn.svg",
+      "bytes": 326,
+      "sha256": "1d1f9a7848cdc31f56a50f01ca186187fc74375e4a6090cda90ad3916d0f27de"
+    },
+    {
+      "path": "themes/default/logo.png",
+      "bytes": 1239711,
+      "sha256": "f3524470459a489ed819589eef3d67991e8313baa2e3b6d3e22946860b299074"
+    },
+    {
+      "path": "themes/default/skin.css",
+      "bytes": 11139,
+      "sha256": "f7bd4057d625d67fe53a38ee1b9fd81fc6bc0927461e01537ff700773b7b0cb0"
+    },
+    {
+      "path": "themes/default/theme.json",
+      "bytes": 11369,
+      "sha256": "548f8c3bc826859071cd8b86059279da4a6d68451df32c31cb773649844571fa"
+    },
+    {
+      "path": "themes/default/town-pattern.svg",
+      "bytes": 614,
+      "sha256": "64a972d29ed7660d8df7d727b1dc6344c0e852200740ef43b5a5d0db952ddaeb"
+    },
+    {
+      "path": "themes/halloween/characters/bat.svg",
+      "bytes": 455,
+      "sha256": "dbec3ec42440bc799129cd58fb53b558a5248e13a0491b85bb113877206f0385"
+    },
+    {
+      "path": "themes/halloween/characters/cat.svg",
+      "bytes": 508,
+      "sha256": "b64f54a3ba14dc2c5c033517bc2adc523dfae791d4bafe88d445df2fa0f42f9d"
+    },
+    {
+      "path": "themes/halloween/characters/chicken.svg",
+      "bytes": 1259,
+      "sha256": "c36a98d38b810abdd583611e920001cd51c930271e77dc52f3219187be642d58"
+    },
+    {
+      "path": "themes/halloween/characters/dog.svg",
+      "bytes": 1453,
+      "sha256": "8bd177afc9a669b8488e0f86261bfa2be27432483f63c716fffc78a466a626cc"
+    },
+    {
+      "path": "themes/halloween/characters/ghost.svg",
+      "bytes": 425,
+      "sha256": "8e1f0b0f659cfb2cee18208ac00fa55170ff005289422aede405d4ce90bb05f6"
+    },
+    {
+      "path": "themes/halloween/characters/monkey.svg",
+      "bytes": 1727,
+      "sha256": "994dce9ef8ef939d0364af12263dde396a76439a6ee17d7bf6f3cd5273b90f38"
+    },
+    {
+      "path": "themes/halloween/characters/pig.svg",
+      "bytes": 1560,
+      "sha256": "b0f4b2fbc451ab8f2ff469a74eeba931ef3f6c45c330854654ed7d918a13217c"
+    },
+    {
+      "path": "themes/halloween/characters/pumpkin.svg",
+      "bytes": 434,
+      "sha256": "e3469e11bb523c8562f58766c4ad0acb286604ea95519149cac276be577c020d"
+    },
+    {
+      "path": "themes/halloween/icons/candy.svg",
+      "bytes": 361,
+      "sha256": "f912a79b4e3dc01c0d63d72aa3edaa69ccc8f1177bee402de5474bec0abad78a"
+    },
+    {
+      "path": "themes/halloween/icons/cauldron.svg",
+      "bytes": 447,
+      "sha256": "d44d97d786b1e418134cfedb64a8cd7e4e5b8c69183904f3f2053f6f2510e62e"
+    },
+    {
+      "path": "themes/halloween/icons/haunted-house.svg",
+      "bytes": 386,
+      "sha256": "815d93f4dab81ab8ce1011643df1af6165d766300d6f5f1f74aae5395bd7975a"
+    },
+    {
+      "path": "themes/halloween/icons/pumpkin.svg",
+      "bytes": 434,
+      "sha256": "e3469e11bb523c8562f58766c4ad0acb286604ea95519149cac276be577c020d"
+    },
+    {
+      "path": "themes/halloween/logo.png",
+      "bytes": 1657691,
+      "sha256": "f8d6301b305509869831e1ccfbbd38a94ad88a4d1f0311cb8c50a476024fbb5d"
+    },
+    {
+      "path": "themes/halloween/night-pattern.svg",
+      "bytes": 447,
+      "sha256": "660db6b736c1b06a6a2fc0c9cdaaf68d02c070a8af2d187d81f763cf8a31b50a"
+    },
+    {
+      "path": "themes/halloween/skin.css",
+      "bytes": 2966,
+      "sha256": "17bf1dea27e84043a8fc69baadefab8de622f6e746451b7ebd25b5d8173f198f"
+    },
+    {
+      "path": "themes/halloween/theme.json",
+      "bytes": 2482,
+      "sha256": "e7af9061bc1363c53cb319fe3d534c149c5039c2b6a2abec183f6d101fb34c9b"
+    },
+    {
+      "path": "themes/lantern-festival/characters/chicken.svg",
+      "bytes": 1199,
+      "sha256": "83f9ca74fa46693e4fb3555bcd17a9d989ff36b4ab7c9471ed52f12fee37b426"
+    },
+    {
+      "path": "themes/lantern-festival/characters/dog.svg",
+      "bytes": 1365,
+      "sha256": "c4fdaea87e8ea7ed0b91b234520d5b923f5cdb392a567b51934abadc632b5aab"
+    },
+    {
+      "path": "themes/lantern-festival/characters/monkey.svg",
+      "bytes": 1498,
+      "sha256": "0d96fbbd56e0ae91382ce56cf498f431b513ccca456ab253d18208a4daaf597c"
+    },
+    {
+      "path": "themes/lantern-festival/characters/pig.svg",
+      "bytes": 1313,
+      "sha256": "1d13f0b6fabd5759053bbe9b6d20617de56bfb197bdb3a843e17896d98e258ad"
+    },
+    {
+      "path": "themes/lantern-festival/icons/lantern.svg",
+      "bytes": 471,
+      "sha256": "11cf2fb4cb2232d3e73a035c0e62277ad4a31622865d03807cab7c53971db2cd"
+    },
+    {
+      "path": "themes/lantern-festival/icons/pavilion.svg",
+      "bytes": 421,
+      "sha256": "4a4ed06ee42c3acc657a0df4332dc88e8ed07f04c843e4e73be90ccf9c8a3ad0"
+    },
+    {
+      "path": "themes/lantern-festival/icons/rabbit-lantern.svg",
+      "bytes": 556,
+      "sha256": "7315a1be474fb52fbed25754905a9f7e5442d80237e0c1254cf6f55667af346c"
+    },
+    {
+      "path": "themes/lantern-festival/icons/tangyuan.svg",
+      "bytes": 518,
+      "sha256": "ed6b4225518ab60b80d84d3928c84dade2e99587d24bd2ff2e508d63edd8d816"
+    },
+    {
+      "path": "themes/lantern-festival/lantern-pattern.svg",
+      "bytes": 508,
+      "sha256": "22b2ba5f18d0039e34d2189ef35795d91011800cd25b0fa506a6fdd2fbe6f54a"
+    },
+    {
+      "path": "themes/lantern-festival/logo.png",
+      "bytes": 1820457,
+      "sha256": "976911defdb17dc9d29f41f599dba7335f0e162242768eb6e4541248258256b1"
+    },
+    {
+      "path": "themes/lantern-festival/skin.css",
+      "bytes": 2971,
+      "sha256": "8d5e6e2ad89818bf84bb9211577da6dc47371f4a6eff0a04fd631d485859d0c5"
+    },
+    {
+      "path": "themes/lantern-festival/theme.json",
+      "bytes": 3518,
+      "sha256": "5588b1ea6717c80a95837957aa0b6abfb3bcdcf6ab1226841ad685910c44f00e"
+    },
+    {
+      "path": "themes/lunar-new-year/characters/chicken.svg",
+      "bytes": 1187,
+      "sha256": "0957505efb40cb01ea128e908567b0754d9dca6791033beb2dd601bb66755982"
+    },
+    {
+      "path": "themes/lunar-new-year/characters/dog.svg",
+      "bytes": 1353,
+      "sha256": "368ceb472b787591102e318a33576cc29e331c3769531abb387c8b0818bfa58d"
+    },
+    {
+      "path": "themes/lunar-new-year/characters/monkey.svg",
+      "bytes": 1802,
+      "sha256": "48982490ef7f0e7cd58e0af0a033c6dbb68f35271ccd6be1aeca058481f25ca6"
+    },
+    {
+      "path": "themes/lunar-new-year/characters/pig.svg",
+      "bytes": 1617,
+      "sha256": "1b0309dfeb2bbd3d7ffb408748d9476dcf8517a5e830b04f5a3430267e30c844"
+    },
+    {
+      "path": "themes/lunar-new-year/icons/courtyard.svg",
+      "bytes": 404,
+      "sha256": "a3eec0c52f1219bbf6838f78e9f326893f9b72117708a43733cfdcea6abc53ba"
+    },
+    {
+      "path": "themes/lunar-new-year/icons/envelope.svg",
+      "bytes": 375,
+      "sha256": "c6b3884cb594e0d44293e90be4008e67cc8ffb71859cddb7bf795cd697ff412b"
+    },
+    {
+      "path": "themes/lunar-new-year/icons/ingot.svg",
+      "bytes": 342,
+      "sha256": "506cc4673b245346cbfda8b49d22ae0a9228d9c98323ea0d01327354124d6546"
+    },
+    {
+      "path": "themes/lunar-new-year/icons/lantern.svg",
+      "bytes": 382,
+      "sha256": "443c047dfb6ce61801d2a020a34efcbe4632a93a172fd582863dc8232b55b47f"
+    },
+    {
+      "path": "themes/lunar-new-year/icons/tea.svg",
+      "bytes": 344,
+      "sha256": "dd5836d7f143eabe1abd7d0941c9b87ea0ae982ffa6b49a40cde252a4134099d"
+    },
+    {
+      "path": "themes/lunar-new-year/logo.png",
+      "bytes": 1643522,
+      "sha256": "f4fc06a825fdb3aff93fa67da5b95edd2ef95419cfa3d59ffa70d96d4d7691ad"
+    },
+    {
+      "path": "themes/lunar-new-year/skin.css",
+      "bytes": 3094,
+      "sha256": "39278383918d693f2b4e58229d67a4380d1f8d80f2d948f45b547a0d286c8338"
+    },
+    {
+      "path": "themes/lunar-new-year/spring-pattern.svg",
+      "bytes": 487,
+      "sha256": "949b2d18423fe7fae5ffbdb85cf36c215e023a82843c218d8b2779a79ff4fa02"
+    },
+    {
+      "path": "themes/lunar-new-year/theme.json",
+      "bytes": 3460,
+      "sha256": "e7efc5e360022757e562c60ef33ec90e0da0d3122ae58f3ece25161b5041bb00"
+    },
+    {
+      "path": "themes/mid-autumn/characters/chicken.svg",
+      "bytes": 1221,
+      "sha256": "e00756a39a56909b3eae2a7483d4a06c087cef5f2fde5e3fdf0e27f748837d12"
+    },
+    {
+      "path": "themes/mid-autumn/characters/dog.svg",
+      "bytes": 1387,
+      "sha256": "0eafc522defcdae0e7714af749b77e62cd4bd8a0298602d7f5a05201ee812371"
+    },
+    {
+      "path": "themes/mid-autumn/characters/monkey.svg",
+      "bytes": 1520,
+      "sha256": "330ae303044e6e98df759f411d05c1b5c60c15348192a9c27c71a6913c9b0d49"
+    },
+    {
+      "path": "themes/mid-autumn/characters/pig.svg",
+      "bytes": 1335,
+      "sha256": "86afd21570a25a15a41804f24c7c46cda31f3e769b5eb4376df4bf7f56506cda"
+    },
+    {
+      "path": "themes/mid-autumn/icons/moon.svg",
+      "bytes": 468,
+      "sha256": "8dcee4bb16e4dbaef36633416250a2331db6eea5b0da0be81042fe4a7012bf1f"
+    },
+    {
+      "path": "themes/mid-autumn/icons/mooncake.svg",
+      "bytes": 457,
+      "sha256": "3046200fbfeed5b2c5ab192ee3acdd95297c20220d27fd25da8923c57c0c9d18"
+    },
+    {
+      "path": "themes/mid-autumn/icons/osmanthus.svg",
+      "bytes": 447,
+      "sha256": "fdef1f7120af604322c13d422f5709ef65ecbeecf92f9b0048c179ed1d4f0dff"
+    },
+    {
+      "path": "themes/mid-autumn/icons/pavilion.svg",
+      "bytes": 411,
+      "sha256": "733d81814c55af7b50c5883895962d360c569316cd5e34faeaf4472fa9eed7ea"
+    },
+    {
+      "path": "themes/mid-autumn/icons/rabbit.svg",
+      "bytes": 760,
+      "sha256": "7a5518b4e7961070875da01e0e2f6c845d6548f127d3e593943c7086f19f6313"
+    },
+    {
+      "path": "themes/mid-autumn/logo.png",
+      "bytes": 2071250,
+      "sha256": "a823c80950bb9e38c42eec9c2634f845c4f3810c80b75253758fbc594f931450"
+    },
+    {
+      "path": "themes/mid-autumn/moon-pattern.svg",
+      "bytes": 361,
+      "sha256": "eef657559922513282ef30df9b0c0ffdcfff2fe52e893a92f3e61e608d2303db"
+    },
+    {
+      "path": "themes/mid-autumn/skin.css",
+      "bytes": 2968,
+      "sha256": "3d738526b956250328024de40f703a478690ae7d6db5221004867e318353ed42"
+    },
+    {
+      "path": "themes/mid-autumn/theme.json",
+      "bytes": 3513,
+      "sha256": "ffc8fd824c2ed33ae08518eb67208b99f6ac33708ebf4fd2d8abba4d39961ce9"
+    },
+    {
+      "path": "themes/README.md",
+      "bytes": 5474,
+      "sha256": "fb3b19268ecbeb29ce787bdbc72ef29daa1c1205a5cbabd8bdda951382055993"
+    },
+    {
+      "path": "verification/http-check.json",
+      "bytes": 16161,
+      "sha256": "7891b670110f593290aaee3be3133895ddf4b40eb1031f5ed901291c2a5bc3c5"
+    },
+    {
+      "path": "verification/local-game.png",
+      "bytes": 86294,
+      "sha256": "760276a34257d897ff7021063a95e0845890eed04ce39b48b7430f5c4cef4709"
+    },
+    {
+      "path": "verification/test-results.txt",
+      "bytes": 4069,
+      "sha256": "f3ac1b736a39bd00912c9512f8512e9bf77d81e3da3f4e0e5eb9b1b7eb66cf88"
+    },
+    {
+      "path": "verification/搬遷驗證報告.md",
+      "bytes": 3494,
+      "sha256": "161232baeae6508fcfdc237427d1e9e12b839164869079b4013791b7450c0d30"
+    },
+    {
+      "path": "本機使用說明.md",
+      "bytes": 2985,
+      "sha256": "a638f21b60a7829a9bff79b5f43cdc6faa025222056599377dc72c2515e3d7b6"
+    },
+    {
+      "path": "開啟大富翁.command",
+      "bytes": 370,
+      "sha256": "c5060aa6e9db345115cecf0e0f05700790e45a2ab80fc5c41afa94f7081dc061"
+    }
+  ]
+}

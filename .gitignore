@@ -1,0 +1,5 @@
+dist/
+node_modules/
+*.log
+monopoly-local-backup.zip
+.DS_Store

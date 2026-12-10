@@ -1,0 +1,32 @@
+/* 中秋月圓美術：沿用共用尺寸、操作與玩家識別色。 */
+body{background-color:#edf1f8;background-image:radial-gradient(ellipse at 50% 0,#fff3d9,transparent 70%),radial-gradient(#ac8bbc2e .8px,transparent 1px);background-size:100% 100%,18px 18px}
+.board{border-color:#486387;box-shadow:0 0 0 2px #ffe4a9,0 0 0 4px #9cafc7,0 6px 0 4px #bdcddd,0 9px 0 4px #6d86a6,0 16px 24px #30456630}
+.interior{background-color:#edf1f8;background-image:url('moon-pattern.svg');background-size:180px 180px}
+.interior::after{color:#9775a5}
+.in-right{background-color:#edf1f8}
+.t-chance{background:#f9e1aa}.t-fate{background:#f0d2e4}
+.t-chance .mark{color:#816030;background:linear-gradient(#fff0c5,#f1cf83);border-color:#9d6232}
+.t-fate .mark{color:#875270;background:linear-gradient(#fff0f5,#e6b0cb);border-color:#a86d91;text-shadow:0 2px 0 #f7edff;box-shadow:0 2px 0 #bf8faa}
+.t-go,.t-bonus{background:radial-gradient(ellipse at center,#fff0c9,#dfebce)}
+.t-portal{background:radial-gradient(ellipse at center,#fff4ff,#d4c1ea)}
+.t-jail,.cjail{background:repeating-linear-gradient(135deg,#e7dfee 0 10px,#d7cce1 10px 12px)}
+.t-rest,.t-fork{background:linear-gradient(#edf1d9,#d6e2c2)}
+.t-tax{background:linear-gradient(#ffe4cf,#edbea9)}.t-path{background:#f7e3bc}.t-airport{background:#e9e4f3}
+.setup-card{background:linear-gradient(#dbe5f3,#fffaf1 180px)}
+.setup-logo span{background:#f3d184;box-shadow:3px 4px 0 #48638733}
+.setup-sub,.deck{color:#65728a}
+.setup-card .sp{background:#edf1f8;border-color:#d7c6e1}
+.setup-card .seg{border-color:#9781a5;box-shadow:0 2px 0 #d9cbe3}
+.setup-card .seg button.on{background:linear-gradient(#f1dcb8,#e5c48c);color:#304566;box-shadow:inset 0 2px 0 #f5eaff}
+.top .btn,.round{background:linear-gradient(#fffaf1,#eee3f3);border-color:#796287;box-shadow:0 2px 0 #b6a2c3}
+#turn{background:linear-gradient(145deg,#e0e9f5,#fffaf1 65%);border-color:#486387;box-shadow:0 4px 0 #ad91bd,0 10px 24px #30456626}
+.turn-name{color:#304566}.turn-status{color:#706079}
+#turn .actions .btn.primary,#modal .m-btns .primary,#info .m-btns .primary,#btnStart,#wBtns .btn{background:linear-gradient(#fae2a7,#edc87d);color:#65462b;text-shadow:none;box-shadow:inset 0 2px 0 #fff0ce,0 3px 0 #a77348}
+.wheel-card{background:linear-gradient(155deg,#f9e1aa,#fffaf1 60%)}
+#wheelModal[data-kind="fate"] .wheel-card{background:linear-gradient(155deg,#f5d9e8,#fffaf1 60%);border-color:#80628e}
+.wheel-fate .wheel-rim{stroke:#a86d91}.wheel-fate .wheel-rim-light{stroke:#e1a9c9}.wheel-fate .wheel-hub{fill:#f1cde0}
+#wheelModal[data-kind="fate"] .pointer::after{background:#e1a9c9}
+.pcard{background:#fffaf1;border-color:#806b8d}.pcard-band{border-bottom-color:#806b8d}
+.pcard-group,.after{background:#edf1f8}.pcard tr.th{background:#eee3f3}.pcard tr.hl{background:#f9e1aa}
+.victory-hero{background:radial-gradient(ellipse at center,#f9e1aa,#f8edff 75%);border-color:#c6aad9}
+@media(forced-colors:active){.board{box-shadow:none}.interior{background-image:none}}

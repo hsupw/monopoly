@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://fonts.gstatic.com/s/fredoka/v17/X7nP4b87HvSqjb_WIi2yDCRwoQ_k7367_B-i2yQag0-mac3OwyLMFg.ttf",
+    "file": "fredoka-500.ttf",
+    "bytes": 48792
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fredoka/v17/X7nP4b87HvSqjb_WIi2yDCRwoQ_k7367_B-i2yQag0-mac3OFiXMFg.ttf",
+    "file": "fredoka-700.ttf",
+    "bytes": 48588
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz76Cy_Co.ttf",
+    "file": "noto-sans-tc-400.ttf",
+    "bytes": 7090820
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz70e1_Co.ttf",
+    "file": "noto-sans-tc-700.ttf",
+    "bytes": 7085600
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/notosanstc/v40/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz7wm1_Co.ttf",
+    "file": "noto-sans-tc-900.ttf",
+    "bytes": 7079852
+  }
+]

@@ -1,0 +1,32 @@
+/* 聖誕美術只調整外觀，沿用共用版面、操作與玩家識別色。 */
+body{background-color:#edf4f0;background-image:radial-gradient(ellipse at 50% 0,#fff9e8,transparent 72%),radial-gradient(#769d892e .8px,transparent 1px);background-size:100% 100%,18px 18px}
+.board{border-color:#35594a;box-shadow:0 0 0 2px #fff5d7,0 0 0 4px #8fae98,0 6px 0 4px #c5b58e,0 9px 0 4px #698976,0 16px 24px #29483f26}
+.interior{background-color:#eaf3ed;background-image:url('snow-pattern.svg');background-size:180px 180px}
+.in-right{background-color:#eaf3ed}.interior::after{color:#527a66}
+.t-chance{background:#f8e5b7}.t-fate{background:#f3d6d2}
+.t-chance .mark{background:linear-gradient(#fff3cf,#edcb7e);color:#795e27;border-color:#8c743d}
+.t-fate .mark{background:linear-gradient(#ffebe7,#e6aaa3);color:#8d453f;border-color:#9d5d53;text-shadow:0 2px 0 #fff1ec;box-shadow:0 2px 0 #bc8279}
+.t-go,.t-bonus{background:radial-gradient(ellipse at center,#fff7d8,#cfe5d4)}
+.go-word{color:#35624b;border-color:#35624b}
+.t-portal{background:radial-gradient(ellipse at center,#f9ffff,#c9e2e7)}
+.t-jail,.cjail{background:repeating-linear-gradient(135deg,#e4ecea 0 10px,#d1dedb 10px 12px)}
+.t-rest,.t-fork{background:linear-gradient(#f0f4e2,#d8e7d9)}
+.t-tax{background:linear-gradient(#ffebe2,#edc8bf)}.t-path{background:#f6ecd0}.t-airport{background:#e5f1f5}
+.setup-card{background:linear-gradient(#d9eadd,#fffdf5 180px)}
+.setup-logo span{background:#f3d28a;box-shadow:3px 4px 0 #557b6433}
+.setup-sub,.deck{color:#557567}
+.setup-card .sp{background:#edf3e9;border-color:#d0dfcf}
+.setup-card .seg{border-color:#8da693;box-shadow:0 2px 0 #d3dfd0}
+.setup-card .seg button.on{background:linear-gradient(#c9e4cf,#a7cdb2);color:#29483f;box-shadow:inset 0 2px 0 #f0f9ec}
+.top .btn,.round{background:linear-gradient(#fffdf5,#e7f0e9);border-color:#648573;box-shadow:0 2px 0 #a7bfac}
+#turn{background:linear-gradient(145deg,#e4f0e4,#fffdf5 65%);border-color:#557b64;box-shadow:0 4px 0 #9cb89f,0 10px 24px #29483f26}
+.turn-name{color:#29483f}.turn-status{color:#5e756c}
+#turn .actions .btn.primary,#modal .m-btns .primary,#info .m-btns .primary,#btnStart,#wBtns .btn{background:linear-gradient(#f9dc93,#e9bc67);color:#514023;text-shadow:none;box-shadow:inset 0 2px 0 #fff3ce,0 3px 0 #a88a50}
+.wheel-card{background:linear-gradient(155deg,#e0efd9,#fffdf5 60%);border-color:#6c8560}
+#wheelModal[data-kind="fate"] .wheel-card{background:linear-gradient(155deg,#f4d9d2,#fffdf5 60%);border-color:#a8776a}
+.wheel-chance .wheel-rim{stroke:#527653}.wheel-chance .wheel-rim-light{stroke:#aaca91}.wheel-chance .wheel-hub{fill:#d9e8bc}
+.wheel-fate .wheel-rim{stroke:#975f52}.wheel-fate .wheel-rim-light{stroke:#e6a399}.wheel-fate .wheel-hub{fill:#f2c7ba}
+.pcard{background:#fffdf5;border-color:#6d8c76}.pcard-band{border-bottom-color:#6d8c76}
+.pcard-group,.after{background:#edf3e6}.pcard tr.th{background:#e7eee0}.pcard tr.hl{background:#f8e5b7}
+.victory-hero{background:radial-gradient(ellipse at center,#f9e6b4,#edf6eb 75%);border-color:#b5c59b}
+@media(forced-colors:active){.board{box-shadow:none}.interior{background-image:none}}

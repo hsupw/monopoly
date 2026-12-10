@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "name": "經典原版",
+  "description": "暖白紙感棋盤、繽紛小鎮街區，與四位動物夥伴一起經營夢想城市。",
+  "title": "大富翁",
+  "characters": [
+    {
+      "name": "猴",
+      "image": "characters/monkey.svg"
+    },
+    {
+      "name": "雞",
+      "image": "characters/chicken.svg"
+    },
+    {
+      "name": "狗",
+      "image": "characters/dog.svg"
+    },
+    {
+      "name": "豬",
+      "image": "characters/pig.svg"
+    }
+  ],
+  "icons": {
+    "cafe": "icons/cafe.svg",
+    "bank": "icons/bank.svg",
+    "villa": "icons/villa.svg",
+    "park": "icons/park.svg",
+    "school": "icons/school.svg",
+    "factory": "icons/factory.svg",
+    "apartment": "icons/apartment.svg",
+    "stadium": "icons/stadium.svg",
+    "house": "icons/house.svg",
+    "building": "icons/building.svg",
+    "tower": "icons/tower.svg",
+    "shop": "icons/shop.svg",
+    "plane": "icons/plane.svg",
+    "tv": "icons/tv.svg",
+    "ban": "icons/ban.svg",
+    "jail": "icons/jail.svg",
+    "warn": "icons/warn.svg",
+    "coin": "icons/coin.svg",
+    "up": "icons/up.svg",
+    "down": "icons/down.svg",
+    "fork": "icons/fork.svg"
+  },
+  "cells": {
+    "B0": {
+      "name": "起點 GO"
+    },
+    "L4": {
+      "name": "晨光咖啡",
+      "icon": "cafe"
+    },
+    "L3": {
+      "name": "金穗銀行",
+      "icon": "bank"
+    },
+    "L2": {
+      "name": "傳送門"
+    },
+    "L1": {
+      "name": "命運"
+    },
+    "T0": {
+      "name": "監獄"
+    },
+    "T1": {
+      "name": "花園別墅",
+      "icon": "villa"
+    },
+    "T2": {
+      "name": "命運"
+    },
+    "T3": {
+      "name": "機會"
+    },
+    "T4": {
+      "name": "岔路"
+    },
+    "T5": {
+      "name": "花見商店",
+      "icon": "shop"
+    },
+    "T6": {
+      "name": "櫻花公園",
+      "icon": "park"
+    },
+    "T7": {
+      "name": "北機場",
+      "icon": "plane"
+    },
+    "T8": {
+      "name": "監獄"
+    },
+    "R1": {
+      "name": "青禾學園",
+      "icon": "school"
+    },
+    "R2": {
+      "name": "機會"
+    },
+    "R3": {
+      "name": "綠川工坊",
+      "icon": "factory"
+    },
+    "R4": {
+      "name": "傳送門"
+    },
+    "B8": {
+      "name": "休息站"
+    },
+    "B7": {
+      "name": "海風公寓",
+      "icon": "apartment"
+    },
+    "B6": {
+      "name": "南機場",
+      "icon": "plane"
+    },
+    "B5": {
+      "name": "蔚藍商廈",
+      "icon": "building"
+    },
+    "B4": {
+      "name": "出事了"
+    },
+    "B3": {
+      "name": "直達 GO"
+    },
+    "B2": {
+      "name": "機會"
+    },
+    "B1": {
+      "name": "晴海小築",
+      "icon": "house"
+    },
+    "M1": {
+      "name": "命運"
+    },
+    "M2": {
+      "name": "捷徑"
+    },
+    "M3": {
+      "name": "星河高塔",
+      "icon": "tower"
+    },
+    "M4": {
+      "name": "星光球場",
+      "icon": "stadium"
+    },
+    "CJ": {
+      "name": "中央監獄"
+    }
+  },
+  "groups": {
+    "orange": {
+      "name": "晨光街區",
+      "color": "#efbd82"
+    },
+    "pink": {
+      "name": "花見街區",
+      "color": "#e9b0bd"
+    },
+    "green": {
+      "name": "青禾街區",
+      "color": "#9acbb0"
+    },
+    "blue": {
+      "name": "晴海街區",
+      "color": "#9fc5df"
+    },
+    "purple": {
+      "name": "星河街區",
+      "color": "#c1b0db"
+    },
+    "air": {
+      "name": "航空航線",
+      "color": "#bacbd3"
+    }
+  },
+  "levels": [
+    "空地",
+    "1 棟房",
+    "2 棟房",
+    "3 棟房",
+    "旅館"
+  ],
+  "wheels": {
+    "chance": {
+      "title": "機會輪盤",
+      "mark": "?",
+      "segments": [
+        {
+          "text": "沒事",
+          "color": "#fff6b8"
+        },
+        {
+          "text": "+$3000",
+          "color": "#c8f3dc"
+        },
+        {
+          "text": "-$3000",
+          "color": "#ffc9c0"
+        },
+        {
+          "text": "坐牢",
+          "color": "#dcdfee"
+        },
+        {
+          "text": "-$1000",
+          "color": "#ffe2da"
+        },
+        {
+          "text": "+$2000",
+          "color": "#dcf7e8"
+        },
+        {
+          "text": "前往晴海小築",
+          "color": "#ffe0bd"
+        },
+        {
+          "text": "出獄許可",
+          "color": "#dbe8ff"
+        }
+      ]
+    },
+    "fate": {
+      "title": "命運輪盤",
+      "mark": "!",
+      "segments": [
+        {
+          "text": "回到GO",
+          "color": "#c8f3dc"
+        },
+        {
+          "text": "坐牢",
+          "color": "#dcdfee"
+        },
+        {
+          "text": "+$1000",
+          "color": "#dcf7e8"
+        },
+        {
+          "text": "-$3000",
+          "color": "#ffc9c0"
+        },
+        {
+          "text": "沒事",
+          "color": "#fff6b8"
+        }
+      ]
+    }
+  },
+  "palette": {
+    "paper": "#f5f0e6",
+    "grid": "#e5dfd2",
+    "ink": "#293d48",
+    "card": "#fffdf7",
+    "muted": "#626f76",
+    "hl": "#f5d477",
+    "coral": "#eea28b",
+    "mint": "#a4d5bc",
+    "lav": "#c5b9df"
+  },
+  "text": {
+    "build.hotel": "升級旅館",
+    "build.house": "加蓋第 {0} 棟房",
+    "rules": "<ol class=\"rules\">\n<li><b>目標</b>：讓對手破產，最後留下的玩家獲勝。設定回合上限時，時間到由總資產（現金＋地產＋建築）最高者獲勝。</li>\n<li><b>先手</b>：開局隨機決定由誰先開始。</li>\n<li><b>移動</b>：擲兩顆骰子，從 GO 往上、沿順時針前進。每次經過或停在 GO 領 {0}。</li>\n<li><b>岔路</b>：可繼續走外圈，或付 {1} 通行費往下走捷徑直通「出事了」。捷徑較短、較快領到 GO 薪水；外圈地產較多。選擇時會提示各條路會停在哪一格。</li>\n<li><b>地產</b>：停在無主地產可以購買；停在自己的地產可以加蓋，每次最多蓋 {2} 層（3 棟房後升級旅館，每層費用為地價一半）；停在別人的地產要付過路費。</li>\n<li><b>同色地產</b>：同一色帶的地產全部擁有時，過路費 ×{3}（色帶上會出現 ★）。</li>\n<li><b>機場</b>：擁有 1 座過路費 {4}，兩座都擁有 {5}。</li>\n<li><b>? 機會 ／ ! 命運</b>：轉動對應輪盤，結果立即生效。</li>\n<li><b>監獄</b>：停在角落監獄就入獄；輪盤「坐牢」或連續三次擲出兩顆同點數會被送進中央監獄。之後每回合擲骰，角落監獄要 {6} 點以上、中央監獄要 {7} 點以上才能出獄，並直接前進該點數。也可以付 {8} 保釋或使用出獄許可；失敗 {9} 次會強制付保釋金出獄。</li>\n<li><b>兩顆同點數</b>：兩顆骰子點數相同可以再擲一次。</li>\n<li><b>傳送門</b>：可免費傳送到另一個傳送門。</li>\n<li><b>出事了</b>罰 {10}；<b>直達 GO</b> 立即回到起點並得 {11}。</li>\n<li><b>破產</b>：現金不夠時會自動以半價變賣建築與地產，仍不夠即破產出局。</li>\n</ol><p class=\"muted\">點任何格子可查看詳情；按空白鍵或 Enter 可快速操作，Esc 關閉說明視窗。右上角 ⏩ 可切換快速模式。</p>",
+    "description.go": "起點。每次經過或停留都能領取 {0}。",
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 晴海小築，或拿到出獄許可。",
+    "description.fate": "停在這裡要轉「命運」輪盤：一半機率沒事，其餘可能回到 GO、坐牢、得到或失去金錢。",
+    "description.jail": "停在這裡就會入獄。之後每回合擲骰，點數 {0} 以上即可出獄並前進該點數；也可以付 {1} 保釋或使用出獄許可。",
+    "description.cjail": "輪盤轉到「坐牢」或連續三次擲出兩顆同點數會被送來這裡。點數 {0} 以上才能出獄，出獄後從上方的「命運」格開始前進。",
+    "description.rest": "休息一下，什麼事都不會發生。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 星河高塔、星光球場，直通「出事了」，較快回到起點）。",
+    "description.path": "捷徑通道，箭頭是前進方向。從岔路進入捷徑時要付 {0} 通行費。",
+    "effect.none": "平安無事",
+    "effect.cashGain": "獲得 {0}",
+    "effect.cashPay": "支付 {0}",
+    "effect.jail": "立刻進入中央監獄",
+    "effect.goto": "直接前往 {0}",
+    "effect.go": "回到起點並領取 {0}",
+    "effect.card": "獲得一張出獄許可",
+    "message.thirdDouble": "{0} 連續 {1} 次擲出兩顆同點數，被送進中央監獄！",
+    "message.jailSuccess": "{0} 擲出 {1} 點，成功出獄！",
+    "message.forcedBail": "{0} 擲出 {1} 點，第 {2} 次失敗，強制支付保釋金 {3}",
+    "message.jailFailure": "{0} 擲出 {1} 點，出獄失敗（需要 {2} 點以上）",
+    "message.jailFailureShort": "出獄失敗，需要 {0} 點以上",
+    "message.enterJail": "{0} 走進監獄，被關起來了！",
+    "message.enterJailShort": "{0} 入獄！需擲 {1} 點以上才能出來",
+    "message.tax": "{0} 出事了，罰款 {1}",
+    "message.taxShort": "{0} 出事了！-{1}",
+    "message.bonus": "{0} 直達起點，獲得 {1}！",
+    "message.cannotBuy": "{0} 資金不足，無法購買 {1}",
+    "message.cannotBuyShort": "資金不足，買不起 {0}",
+    "message.buy": "🏠 {0} 購買了 {1}（{2}）",
+    "message.buyShort": "{0} 購買了 {1}{2}",
+    "message.build": "🔨 {0} 把 {1} 蓋到「{2}」（{3}）",
+    "message.rent": "💸 {0} 停在 {1} 的 {2}，支付過路費 {3}",
+    "message.rentShort": "{0} 付給 {1} 過路費 {2}",
+    "message.portal": "🌀 {0} 穿越傳送門！",
+    "message.liquidate": "{0} 現金不足，自動變賣資產",
+    "message.sellBuilding": "{0} 變賣 {1} 的一層建築，得 {2}",
+    "message.sellProperty": "{0} 把 {1} 賣回銀行，得 {2}",
+    "description.portal": "可選擇{0}傳送到另一個傳送門（{1}）。",
+    "portal.pay": "支付 {0} ",
+    "portal.free": "免費",
+    "portal.left": "回到左側，再走一次上方整排",
+    "portal.right": "跳到右側，略過上方整排",
+    "description.tax": "出事了！支付 {0} 給銀行。",
+    "description.bonus": "立刻移動到起點 GO，並獲得 {0}（不另領 GO 薪水）。",
+    "jail.exitHint": "擲 {0}~12 出獄",
+    "jail.status": "坐牢中",
+    "jail.card": "出獄許可",
+    "jail.wait": "關在{0}（已失敗 {1} 次）",
+    "jail.roll": "🎲 擲骰出獄（≥{0}）",
+    "jail.bail": "保釋 {0}",
+    "jail.useCard": "用出獄許可 ×{0}",
+    "hint.chance": "轉機會輪盤",
+    "hint.fate": "轉命運輪盤",
+    "hint.jail": "入獄",
+    "hint.bonus": "直達 GO +{0}",
+    "hint.portal": "可使用傳送門",
+    "hint.go": "停在起點",
+    "hint.rest": "休息",
+    "route.outer": "走外圈",
+    "route.shortcut": "走捷徑（{0}）",
+    "portal.backHint": "會回到左側，再走一次上方整排（晚一點才經過起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與花見街區）。",
+    "group.completed": "，湊齊同色地產！",
+    "board.go": "GO",
+    "route.outerLabel": "外圈",
+    "route.shortcutLabel": "捷徑",
+    "build.two": "一次蓋到{0} {1}",
+    "portal.question": "要{0}傳送到另一個傳送門嗎？"
+  },
+  "stylesheet": "skin.css"
+}

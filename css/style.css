@@ -1,0 +1,347 @@
+:root{
+  --paper:#f6f7fb; --grid:#dde3f1; --ink:#1d2140; --card:#ffffff; --muted:#6b7090;
+  --hl:#ffe45c; --coral:#ff8a73; --mint:#8fe3bb; --lav:#cdbdff;
+  --cur:#ec4b3c;
+  --f-ui:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-num:"Fredoka","Noto Sans TC",system-ui,sans-serif;
+  --chips-h:56px;    /* 棋盤下方玩家標籤列的高度；layout() 會讀這個值幫棋盤留位置 */
+  --top-h:56px;      /* 標題列高度：固定值，內容多寡都不影響，棋盤高度才算得準 */
+}
+@media (max-width:420px){:root{--top-h:50px}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{
+  font-family:var(--f-ui);color:var(--ink);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:22px 22px;min-height:100vh;min-height:100dvh;
+}
+button{font:inherit}
+:focus-visible{outline:3px solid #2f7df6;outline-offset:2px}
+
+/* ---------- header ---------- */
+/* 標題列對齊棋盤的左右邊界（--board-w 由 layout() 寫入），不多也不少。
+   高度固定成 --top-h、而且永不換行，所以「棋盤高度看標題列高度、標題列寬度看棋盤寬度」
+   不會再互相牽動：高度是常數，寬度怎麼變都不影響棋盤。
+   內容排不下時由 fitTop() 逐級精簡（見 app.js），不是靠視窗斷點硬猜。 */
+.top{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;
+  height:var(--top-h);max-width:var(--board-w,100%);margin-inline:auto;
+  transform:scale(var(--top-scale,1))}
+.top>*{flex:none}
+.logo{font-weight:900;font-size:22px;letter-spacing:.06em;display:flex;align-items:center;gap:8px}
+.logo-image{display:block;width:144px;height:48px;object-fit:contain;flex:none}
+.logo-image[hidden],.logo [hidden]{display:none}
+.top-r{display:flex;align-items:center;gap:8px}
+.round{font-family:var(--f-num);font-weight:700;font-size:13px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.rb-sep{margin:0 .3em}
+.narrow-only{display:none}
+/* 逐級精簡：縮小完整標誌 → 精簡回合及按鈕 → 縮字級與內距 → 再壓間距 */
+.top.t1 .logo-image{width:120px;height:40px}
+.top.t3 .logo-image{width:102px;height:34px}
+.top.t4 .logo-image{width:90px;height:30px}
+.top.t2 .rb-word{display:none}
+.top.t2 .rb-sep{margin:0 1px}
+.top.t2 .wide-only{display:none}
+.top.t2 .narrow-only{display:inline}
+.top.t2 .round{padding:4px 9px}
+.top.t3{gap:6px}
+.top.t3 .logo{font-size:19px;letter-spacing:.02em;gap:6px}
+.top.t3 .top-r{gap:5px}
+.top.t3 .btn.sm{padding-left:9px;padding-right:9px}
+.top.t3 .btn.icon{padding:4px 6px}
+.top.t4{gap:4px;padding:0 8px}
+.top.t4 .logo{font-size:16px}
+.top.t4 .top-r{gap:3px}
+.top.t4 .round{font-size:11px;padding:3px 5px}
+.top.t4 .btn.sm{font-size:11.5px;padding-left:5px;padding-right:5px}
+.top.t4 .btn.icon{padding:4px 3px}
+
+/* ---------- buttons ---------- */
+.btn{font-weight:900;color:var(--ink);background:#fff;border:2.5px solid var(--ink);border-radius:12px;padding:11px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer;white-space:nowrap;transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.primary{background:var(--cur);color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.btn:disabled{opacity:.4;pointer-events:none}
+.btn.sm{padding:5px 11px;font-size:13px;border-width:2px;box-shadow:2px 2px 0 var(--ink);border-radius:10px}
+.card{background:var(--card);border:2.5px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}
+.muted{color:var(--muted)}
+
+/* ---------- layout ---------- */
+.layout{display:flex;flex-direction:column;gap:14px;padding:4px 12px 16px;max-width:1440px;margin:0 auto}
+.board-wrap{display:flex;justify-content:center;min-width:0;position:relative}
+
+/* ---------- board ---------- */
+.board{position:relative;display:grid;gap:2px;background:var(--ink);border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;--u:80px}
+.cell{position:relative;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*.03);padding:calc(var(--u)*.06);text-align:center;line-height:1.1;cursor:pointer;overflow:hidden}
+.cell:hover{filter:brightness(.97)}
+.ico{width:calc(var(--u)*.4);height:calc(var(--u)*.4);flex:none;color:var(--ink)}
+.ico svg,.ico .theme-image{width:100%;height:100%;display:block}
+.nm{font-weight:900;font-size:max(9px,calc(var(--u)*.16));white-space:nowrap}
+.nm.sm{font-size:max(8.5px,calc(var(--u)*.14))}
+.sub{font-weight:700;font-size:max(7.5px,calc(var(--u)*.11));color:var(--muted);white-space:nowrap}
+.sub.neg{color:#d63c2f}.sub.pos{color:#12885a}
+.mark{font-family:var(--f-num);font-weight:700;font-size:calc(var(--u)*.52);line-height:.85}
+.go-word{font-family:var(--f-num);font-weight:700;font-size:calc(var(--u)*.34);line-height:1;border:2.5px solid var(--ink);border-radius:8px;padding:.02em .14em;background:#fff}
+.go-arrow{width:calc(var(--u)*.2);height:calc(var(--u)*.2)}
+.t-prop,.t-airport{padding-top:calc(var(--u)*.27)}
+.band{position:absolute;top:0;left:0;right:0;height:calc(var(--u)*.24);background:var(--bc);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:center;gap:2px;font-family:var(--f-num);font-weight:700;font-size:max(8px,calc(var(--u)*.14))}
+.band i{display:inline-block;width:calc(var(--u)*.12);height:calc(var(--u)*.12);background:var(--ink);clip-path:polygon(50% 0,100% 45%,85% 45%,85% 100%,15% 100%,15% 45%,0 45%)}
+.band i.hotel{width:calc(var(--u)*.22);background:#e0482f;clip-path:polygon(0 35%,50% 0,100% 35%,100% 100%,0 100%)}
+/* 地主標記：和棋子同一隻動物。色帶只有 --u*.24 高，圓點放到能塞下的最大尺寸，字級再盡量拉高 */
+.own-dot{width:calc(var(--u)*.21);height:calc(var(--u)*.21);border-radius:50%;background:var(--own);font-size:calc(var(--u)*.15);line-height:1;display:grid;place-items:center;border:1.2px solid var(--ink);margin-right:2px;flex:none}
+/* 手機那種小格子放不下動物（只會糊成一團），收起圖案、單純用顏色辨識 */
+.board.mini-own .own-dot{font-size:0}
+.cell.owned{background:color-mix(in srgb,var(--own) 16%,#fff);box-shadow:inset 0 0 0 calc(var(--u)*.045) var(--own)}
+.board.portrait .rot{transform:rotate(90deg)}
+
+/* 棋子圖層：棋子不住在格子裡，改用 transform 定位，換格時就會補間滑過去 */
+.token-layer{position:absolute;inset:0;pointer-events:none;z-index:4}
+.token{position:absolute;left:0;top:0;line-height:1;transition:transform var(--tok-ms,180ms) linear;will-change:transform}
+.token.snap{transition:none}
+.token.active{z-index:2}
+.token.moving{z-index:3}
+.token-in{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1.5px var(--ink),0 2px 0 1.5px var(--ink)}
+.token.active .token-in{animation:pulse 1.3s ease-in-out infinite}
+.token .token-in.hop{animation:hop .2s ease-out}
+.token .token-in.warp{animation:warp .34s cubic-bezier(.3,1.5,.5,1)}
+@keyframes hop{50%{transform:translateY(-34%) scale(1.12)}}
+@keyframes pulse{50%{transform:scale(1.14)}}
+@keyframes warp{0%{transform:scale(.25);opacity:.3}60%{transform:scale(1.18);opacity:1}100%{transform:scale(1)}}
+.land::before{content:"";position:absolute;inset:0;border:calc(var(--u)*.07) solid var(--cur);animation:land 1.1s ease-out forwards;pointer-events:none;z-index:5}
+@keyframes land{from{opacity:1}to{opacity:0}}
+/* 買地翻牌：轉到側面時才換上地主顏色 */
+.cell.flip{animation:flipCell .42s ease-in-out}
+@keyframes flipCell{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.06)}}
+
+/* interiors */
+.interior{position:relative;display:grid;gap:calc(var(--u)*.08);padding:calc(var(--u)*.14);min-width:0;min-height:0;overflow:hidden}
+.interior>*{position:relative;z-index:1}
+.interior::after{position:absolute;font-family:var(--f-num);font-weight:700;font-size:calc(var(--u)*2.4);line-height:1;opacity:.07;right:4%;bottom:-4%;z-index:0}
+.in-left::after{content:"?"}.in-right::after{content:"!"}
+.in-left{grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"cj" "wheel" "deck"}
+.in-right{grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"wheel" "deck"}
+.board.portrait .in-left{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"wheel cj" "deck cj"}
+.wheel-mini{grid-area:wheel;display:flex;align-items:center;justify-content:center;min-height:0}
+.wheel-mini svg{height:100%;max-width:100%;aspect-ratio:1;filter:drop-shadow(3px 3px 0 var(--ink))}
+.deck{grid-area:deck;display:flex;align-items:center;justify-content:center;gap:.35em;font-weight:900;font-size:max(10px,calc(var(--u)*.19))}
+.dmark{font-family:var(--f-num);font-weight:700;width:1.5em;height:1.5em;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
+.dmark.chance{background:var(--hl)}.dmark.fate{background:var(--coral)}
+.cjail{grid-area:cj;justify-self:center;align-self:center;width:calc(var(--u)*1.7);height:calc(var(--u)*.95);border:2.5px solid var(--ink);border-radius:10px;box-shadow:3px 3px 0 var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:calc(var(--u)*.08);cursor:pointer}
+.board.portrait .cjail{width:calc(var(--u)*1.15);height:calc(var(--u)*1.6)}
+.cj-text{background:#fff;border:2px solid var(--ink);border-radius:8px;padding:2px 6px;display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.cj-text b{font-size:max(9px,calc(var(--u)*.15))}
+.cj-text span{font-size:max(7.5px,calc(var(--u)*.1));font-weight:700;color:var(--muted);white-space:nowrap}
+.cj-exit{position:absolute;z-index:2;pointer-events:none}
+.cj-exit svg{display:block;width:100%;height:100%;overflow:visible}
+.cj-passage-fill{fill:var(--card)}
+.cj-passage-edge,.cj-passage-arrow{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cj-passage-arrow{stroke-width:1.5}
+
+/* ---------- turn panel ---------- */
+/* 操作區預設置中，拖曳偏移由 JS 限制在棋盤與可視範圍內。 */
+.dice-float{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--turn-x,0px)),calc(-50% + var(--turn-y,0px)));z-index:30;display:none;
+  width:min(320px,calc(100% - 16px))}
+.dice-float.show{display:block}
+/* 直向與橫向一致：需要真人操作或正在擲骰時才出現，拖曳位置沿用到下一次操作。 */
+body[data-layout="portrait"] .board-wrap{flex-direction:column;align-items:center}
+/* 很窄的手機：稍微壓縮頭像、骰子與按鈕，卡片才不會比棋盤還寬 */
+@media (max-width:360px){
+  body[data-layout="portrait"] .actions .btn{padding:10px 9px;font-size:13.5px}
+  body[data-layout="portrait"] .tok.lg{width:36px;height:36px;font-size:20px}
+  body[data-layout="portrait"] .die{width:38px;height:38px;padding:5px}
+  body[data-layout="portrait"] #turn{gap:8px;padding:10px}
+}
+#turn{display:flex;flex-direction:column;gap:10px;border-width:3px;border-radius:20px;box-shadow:6px 6px 0 var(--ink);animation:pop .22s cubic-bezier(.3,1.4,.6,1);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#turn.dragging{cursor:grabbing}
+#turn .actions{cursor:default}
+.turn-drag-hint{text-align:center;font-size:11px;line-height:1;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.turn-head{display:flex;align-items:center;gap:10px}
+.tok{width:34px;height:34px;flex:none;border-radius:50%;background:var(--c);color:#fff;font-weight:900;font-size:18px;line-height:1;display:grid;place-items:center;border:2.5px solid #fff;box-shadow:0 0 0 2px var(--ink)}
+/* 頭像 SVG 以 1em 當邊長，沿用原本用 font-size 控制大小的規則（含 mini-own 的 font-size:0 隱藏） */
+.tok svg,.token-in svg,.own-dot svg,.tok .theme-image,.token-in .theme-image,.own-dot .theme-image{width:1em;height:1em;display:block}
+.tok.lg{width:42px;height:42px;font-size:23px}
+.turn-who{flex:1;min-width:0}
+.turn-name{font-weight:900;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.turn-status{font-size:12.5px;color:var(--muted);font-weight:700}
+.dice{display:flex;gap:8px}
+.die{width:44px;height:44px;background:#fff;border:2.5px solid var(--ink);border-radius:11px;box-shadow:2px 2px 0 var(--ink);display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:6px}
+.die i{border-radius:50%;margin:1.5px}
+.die i.on{background:var(--ink)}
+.die.rolling{animation:shake .12s linear infinite}
+@keyframes shake{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions .btn{flex:1 1 auto}
+.thinking{flex:1;text-align:center;font-weight:900;padding:11px;border:2.5px dashed var(--ink);border-radius:12px;color:var(--muted)}
+.thinking span{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--muted);margin:0 1px;animation:dot 1s infinite}
+.thinking span:nth-child(2){animation-delay:.15s}.thinking span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px)}}
+
+/* players：任何裝置都不常駐，一律是標題列標籤叫出來的浮動面板 */
+.players{display:flex;flex-direction:column;gap:6px;padding:10px 10px 8px}
+#playerList{display:flex;flex-direction:column;gap:6px;max-height:min(66vh,540px);max-height:min(66dvh,540px);overflow:auto;overscroll-behavior:contain;padding:2px}
+.pl.focus{animation:plFocus .9s ease-out}
+@keyframes plFocus{from{box-shadow:0 0 0 3px var(--c)}}
+/* 玩家標籤列：固定排在棋盤正下方，永遠只有一列，不跟標題列的按鈕搶位置。
+   高度由 --chips-h 決定（layout() 會讀它替棋盤留高度），所以不需要量測，也不會來回牽動版面。 */
+.pchips{display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:8px;
+  min-width:0;height:var(--chips-h);padding:0 4px;
+  max-width:var(--board-w,100%);margin-inline:auto;
+  transform:scale(var(--chips-scale,1))}   /* 收到最小仍排不下時，整排等比縮小（見 fitChips） */
+.pchip{position:relative;display:inline-flex;align-items:center;gap:6px;flex:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:3px 11px 3px 3px;cursor:pointer;box-shadow:2px 2px 0 var(--ink);transition:transform .08s,box-shadow .08s,background-color .2s}
+.pchip:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.pchip:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+.pchip .tok{width:26px;height:26px;font-size:14px;border-width:2px;box-shadow:0 0 0 1.5px var(--ink)}
+.pchip.active{background:color-mix(in srgb,var(--c) 22%,#fff)}
+.pchip.active .tok{animation:pulse 1.3s ease-in-out infinite}
+.pchip[aria-expanded="true"]{background:var(--hl)}
+.pchip.dead{opacity:.45;filter:grayscale(1)}
+/* 標籤內的東西一律不壓縮，寧可整級收掉也不要擠成半截文字 */
+/* 不再用固定 max-width 截字：放得下就整個名字顯示，放不下由 fitChips() 整排收掉 */
+.pc-name{font-weight:900;font-size:13px;flex:none;white-space:nowrap}
+.pc-cash{font-family:var(--f-num);font-weight:700;font-size:14px;white-space:nowrap;flex:none}
+.pchip .tok{flex:none}
+.pc-jail{width:16px;height:16px;flex:none}
+.pc-jail svg,.pc-jail .theme-image{width:100%;height:100%;display:block}
+.pc-cash.s{display:none}     /* 縮寫金額（20k），排不下時才換上 */
+/* 排不下時由 fitChips() 依實際寬度逐級套用：先收名字 → 金額改縮寫 → 整體縮小。
+   用量到的寬度決定，而不是猜視窗斷點，所以 2~4 人、名字長短、金額位數都能自己調整。 */
+.pchips.hide-name .pc-name{display:none}
+.pchips.short-cash .pc-cash:not(.s){display:none}
+.pchips.short-cash .pc-cash.s{display:inline}
+.pchips.tight{gap:4px}
+.pchips.tight .pchip{padding:2px 7px 2px 2px}
+.pchips.tight .pchip .tok{width:24px;height:24px;font-size:13px}
+.pchips.tight .pc-cash{font-size:12.5px}
+@media (max-width:360px){:root{--chips-h:48px}}
+.pl{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;border:2px solid transparent}
+.pl.active{border-color:var(--ink);background:color-mix(in srgb,var(--c) 12%,#fff)}
+.pl.dead{opacity:.45;filter:grayscale(1)}
+.pl-main{flex:1;min-width:0}
+.pl-name{font-weight:900;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.badge{font-size:11px;font-weight:900;border:1.5px solid var(--ink);border-radius:999px;padding:0 7px;background:#fff}
+.badge.jail{background:#dcdfee}
+.pl-props{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;font-size:12px}
+.chip{font-family:var(--f-num);font-size:11.5px;font-weight:700;padding:0 6px;border-radius:6px;border:1.5px solid var(--ink);background:var(--bc)}
+.pl-money{text-align:right}
+.pl-cash{font-family:var(--f-num);font-weight:700;font-size:18px}
+.pl-assets{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.money-fly{position:fixed;font-family:var(--f-num);font-weight:700;font-size:18px;pointer-events:none;z-index:200;animation:fly 1.2s ease-out forwards}
+.money-fly.pos{color:#12885a}.money-fly.neg{color:#d63c2f}
+@keyframes fly{to{opacity:0;transform:translateY(-38px)}}
+
+/* 共用浮動面板：由標題列按鈕展開，JS 設定 --pop-top / --pop-right / --pop-arrow */
+.popover{position:absolute;z-index:90;top:var(--pop-top,56px);right:var(--pop-right,12px);width:min(360px,calc(100vw - 24px));display:flex;flex-direction:column;padding:10px 12px 8px;opacity:0;visibility:hidden;transform:translateY(-10px) scale(.97);transform-origin:calc(100% - var(--pop-arrow,18px) - 8px) 0;transition:opacity .16s ease,transform .18s ease,visibility 0s linear .18s}
+.popover.open{opacity:1;visibility:visible;transform:none;transition:opacity .16s ease,transform .24s cubic-bezier(.3,1.3,.6,1)}
+.popover::before{content:"";position:absolute;top:-9px;right:var(--pop-arrow,18px);width:14px;height:14px;background:var(--card);border-left:2.5px solid var(--ink);border-top:2.5px solid var(--ink);transform:rotate(45deg);border-radius:3px 0 0 0}
+/* 觸發按鈕在畫面下半部時（例如棋盤下方的玩家標籤），面板改成往上展開，箭頭也翻到底邊 */
+.popover.up{transform:translateY(10px) scale(.97);transform-origin:calc(100% - var(--pop-arrow,18px) - 8px) 100%}
+.popover.up.open{transform:none}
+.popover.up::before{top:auto;bottom:-9px;transform:rotate(225deg)}
+.pop-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.pop-head h3{margin:0;font-size:15px}
+
+/* ---------- overlays ---------- */
+.overlay{position:fixed;inset:0;background:rgba(29,33,64,.42);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:16px;z-index:100}
+.overlay.show{display:flex}
+#wheelModal{z-index:110}#modal{z-index:120}#setup{z-index:130}#info{z-index:140}
+.mcard{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:18px 20px;width:min(420px,100%);max-height:calc(100dvh - 32px);overflow:auto;animation:pop .22s cubic-bezier(.3,1.4,.6,1)}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.mcard h2{margin:0 0 10px;font-size:20px;font-weight:900}
+.m-body{line-height:1.6}
+.m-body p{margin:.4em 0}
+.m-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.m-btns .btn{flex:1}
+.wheel-card{text-align:center}
+.wheel-card h2{display:flex;align-items:center;justify-content:center;gap:8px}
+.wheel-stage{position:relative;width:min(290px,70vw);aspect-ratio:1;margin:14px auto 8px}
+.wheel-rot{width:100%;height:100%}
+.wheel-rot svg{width:100%;height:100%;display:block;filter:drop-shadow(4px 4px 0 var(--ink))}
+.pointer{position:absolute;left:50%;top:-10px;transform:translateX(-50%);width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-top:28px solid var(--ink);z-index:2}
+.w-result{min-height:1.8em;font-weight:700;font-size:16px}
+.w-result b{font-size:22px;font-weight:900;margin-right:6px}
+/* 按鈕區高度固定，轉動前／轉動中／看結果三個階段卡片不會跳動 */
+#wBtns{min-height:45px;align-items:center}
+.tap-hint{flex:1;margin:0;font-size:13px;font-weight:700;color:var(--muted);animation:hintFade 1.4s ease-in-out infinite}
+@keyframes hintFade{50%{opacity:.4}}
+.pcard{border:2.5px solid var(--ink);border-radius:14px;overflow:hidden;background:#fff}
+.pcard-band{background:var(--bc);padding:10px;text-align:center;border-bottom:2.5px solid var(--ink)}
+.pcard-ico{width:40px;height:40px;margin:0 auto 2px}
+.pcard-ico svg,.pcard-ico .theme-image{width:100%;height:100%}
+.pcard-band b{display:block;font-family:var(--f-num);font-size:26px;line-height:1.1}
+.pcard-band small{font-weight:700}
+.pcard table{width:100%;border-collapse:collapse;font-size:14px}
+.pcard td{padding:6px 12px;border-bottom:1px dashed var(--grid)}
+.pcard td:not(:first-child){text-align:right;font-family:var(--f-num);font-weight:700}
+.pcard td.dim{color:var(--muted);font-weight:500}
+.pcard-group{padding:8px 12px;font-size:12.5px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.mate{font-family:var(--f-num);border:1.5px solid var(--ink);border-radius:6px;padding:0 6px;background:#fff;box-shadow:inset 0 -3px 0 var(--own)}
+.pcard tr.th td{font-weight:900;color:var(--muted);font-family:var(--f-ui);font-size:12px}
+.pcard tr.hl{background:#fff6b8;font-weight:900}
+.after{text-align:right;font-size:14px}
+.fork-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fork-opts div{border:2px solid var(--ink);border-radius:12px;padding:10px;font-size:13px;line-height:1.5}
+.fork-opts b{display:block;font-size:16px}
+.fork-opts small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);font-weight:700}
+.neg{color:#d63c2f}.pos{color:#12885a}
+.rules{padding-left:1.2em;margin:0;line-height:1.65;font-size:14.5px}
+.rules li{margin-bottom:6px}
+.rank{display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px dashed var(--grid)}
+.rank b{flex:1}.rank .rk-v{font-family:var(--f-num);font-weight:700}
+.medal{font-size:22px;width:28px;text-align:center}
+.rank.win{background:linear-gradient(90deg,#fff6b8,transparent);border-radius:10px}
+.rank.win .medal{display:inline-block;font-size:26px;animation:medalPop .7s cubic-bezier(.3,1.7,.5,1) .1s both}
+@keyframes medalPop{from{transform:scale(0) rotate(-50deg)}}
+/* 勝利彩帶 */
+.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:160}
+.confetti i{position:absolute;top:-8%;border:1.5px solid var(--ink);animation:fall linear forwards}
+@keyframes fall{from{transform:translate(0,0) rotate(var(--rot))}to{transform:translate(var(--dx),108vh) rotate(calc(var(--rot) + var(--spin)));opacity:.85}}
+
+/* setup */
+.setup-card{width:min(470px,100%)}
+.setup-logo{font-size:42px;font-weight:900;text-align:center;letter-spacing:.1em;line-height:1.1}
+.setup-logo .logo-image{width:min(330px,100%);height:auto;aspect-ratio:3 / 1;margin-inline:auto}
+.setup-logo [hidden]{display:none}
+.setup-logo span{display:inline-block;background:var(--hl);border:3px solid var(--ink);border-radius:10px;padding:0 .2em;transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink)}
+.setup-sub{text-align:center;margin:10px 0 16px;color:var(--muted);font-weight:700}
+.sp{display:flex;align-items:center;gap:10px;margin:8px 0}
+.sp input{flex:1;min-width:0;font:inherit;font-weight:700;border:2.5px solid var(--ink);border-radius:10px;padding:8px 10px;background:#fff;color:var(--ink)}
+.seg{display:inline-flex;border:2.5px solid var(--ink);border-radius:10px;overflow:hidden;background:#fff;flex:none}
+.seg button{font-weight:900;border:0;background:transparent;padding:7px 11px;cursor:pointer;color:var(--ink)}
+.seg button.on{background:var(--ink);color:#fff}
+.seg button+button{border-left:2px solid var(--ink)}
+.setup-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0;font-weight:900;flex-wrap:wrap}
+
+/* toasts */
+/* 標題列現在每種版面都有玩家標籤，提示一律排在它下面，不要蓋住金額 */
+#toasts{position:fixed;top:calc(var(--head-h,56px) + 6px);left:50%;transform:translateX(-50%);z-index:150;display:flex;flex-direction:column;gap:6px;align-items:center;pointer-events:none;width:min(92vw,440px)}
+.toast{background:var(--ink);color:#fff;padding:8px 14px;border-radius:12px;font-weight:700;font-size:14px;text-align:center;transition:opacity .3s,transform .3s;animation:pop .2s}
+.toast b{color:inherit!important}
+.toast.out{opacity:0;transform:translateY(-8px)}
+#saveStatus{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:150;width:min(92vw,480px);margin:0;padding:8px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff4d6;color:var(--ink);font-size:12px;font-weight:700;line-height:1.5;text-align:center;pointer-events:none}
+#saveStatus[hidden]{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+.btn.icon{padding:4px 7px;line-height:0}
+.btn.icon svg{width:18px;height:18px}
+.btn.icon[aria-pressed="true"]#btnSpeed{background:var(--hl)}
+.btn.icon[aria-pressed="false"]#btnSpeed{color:var(--muted)}
+.band .star{color:#b88400;font-size:1.1em;line-height:1;margin-left:1px;-webkit-text-stroke:.5px var(--ink)}
+.cell:focus-visible,.cjail:focus-visible{outline:3px solid #2f7df6;outline-offset:-3px;z-index:6}
+.overlay[inert]{pointer-events:none}
+.mcard:focus{outline:none}
+.resume{width:100%;margin:2px 0 4px;background:var(--hl)}
+
+/* Theme assets retain the original SVG dimensions. */
+.theme-image{object-fit:contain;max-width:100%;max-height:100%;pointer-events:none}
+.go-arrow .theme-image{width:100%;height:100%;display:block}
+.theme-row{gap:12px}
+.theme-row select{min-width:0;max-width:65%;font:inherit;font-weight:700;color:var(--ink);background:var(--card);border:2.5px solid var(--ink);border-radius:10px;padding:7px 10px}
+.theme-description,.theme-status{font-size:12px;line-height:1.5;margin:4px 0 10px;color:var(--muted)}
+.theme-status:empty{display:none}
+#bootStatus{position:fixed;inset:40% 16px auto;text-align:center;font:700 16px system-ui;background:#fff;color:#1d2140;padding:20px;border-radius:12px;z-index:200}
+.resume small{font-weight:700;opacity:.75}
+
+/* Static game introduction remains readable before JavaScript loads. */
+.setup-game-title{text-align:center;font-size:20px;line-height:1.4;margin:10px 0 0}
+.setup-intro{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 14px}

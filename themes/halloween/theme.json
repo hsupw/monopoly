@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "name": "萬聖節派對",
+  "description": "南瓜燈點亮魔法小鎮，與猴、雞、狗、豬四位動物夥伴一起歡度萬聖夜。",
+  "title": "萬聖大富翁",
+  "logo": "logo.png",
+  "stylesheet": "skin.css",
+  "characters": [
+    {"name": "猴", "image": "characters/monkey.svg"},
+    {"name": "雞", "image": "characters/chicken.svg"},
+    {"name": "狗", "image": "characters/dog.svg"},
+    {"name": "豬", "image": "characters/pig.svg"}
+  ],
+  "icons": {"park": "icons/pumpkin.svg", "villa": "icons/haunted-house.svg", "house": "icons/haunted-house.svg", "tower": "icons/haunted-house.svg", "cafe": "icons/cauldron.svg", "shop": "icons/candy.svg"},
+  "palette": {"paper": "#eee5f3", "grid": "#d9cbe3", "ink": "#392c49", "card": "#fffaf2", "muted": "#706079", "hl": "#ffc477", "coral": "#efa18c", "mint": "#bad3a3", "lav": "#c5afe3"},
+  "groups": {
+    "orange": {"name": "南瓜街區", "color": "#f3b16f"},
+    "pink": {"name": "糖果街區", "color": "#eab3d1"},
+    "green": {"name": "魔藥街區", "color": "#b7d399"},
+    "blue": {"name": "月影街區", "color": "#adc6e3"},
+    "purple": {"name": "幽靈街區", "color": "#c3a6df"},
+    "air": {"name": "夜空航線", "color": "#c5bedc"}
+  },
+  "cells": {
+    "L4": {"name": "魔藥咖啡"}, "L3": {"name": "南瓜銀行"},
+    "T1": {"name": "古堡別墅"}, "T5": {"name": "糖果商店"}, "T6": {"name": "南瓜公園"}, "T7": {"name": "月光機場"},
+    "R1": {"name": "魔法學園"}, "R3": {"name": "女巫工坊"},
+    "B7": {"name": "月影公寓"}, "B6": {"name": "星夜機場"}, "B5": {"name": "暮光商廈"}, "B1": {"name": "幽靈小築"},
+    "M3": {"name": "幽靈高塔"}, "M4": {"name": "蝙蝠球場"}
+  },
+  "wheels": {"chance": {"segments": [
+    {"color": "#ffe1a3"}, {"color": "#d4e8bd"}, {"color": "#f3bdab"}, {"color": "#d5c3e9"},
+    {"color": "#f7d0bd"}, {"color": "#e0ecc9"}, {"text": "前往幽靈小築", "color": "#ffc994"}, {"color": "#d5d9f3"}
+  ]}},
+  "text": {
+    "description.chance": "停在這裡要轉「機會」輪盤：可能沒事、得到或失去金錢、坐牢、直接前往 幽靈小築，或拿到出獄許可。",
+    "description.fork": "岔路口：可以繼續走外圈（地產多），或付 {0} 通行費往下走捷徑（經過 幽靈高塔、蝙蝠球場，直通「出事了」，較快回到起點）。",
+    "portal.forwardHint": "會跳到右側，略過上方整排（包含監獄與糖果街區）。"
+  }
+}
